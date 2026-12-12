@@ -2,3 +2,5 @@ filter.so
 filter.h
 results/*.txt
 results-repeat/*.txt
+__pycache__/
+*.pyc

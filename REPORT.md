@@ -99,3 +99,17 @@ docker run --rm --network envoy-bench -v "$PWD/results:/data" \
 - 之后每增加一个 passthrough Go filter：QPS 相对上一档再降约 **9%~11%**，平均延迟再加 **0.09~0.14ms**。
 - 挂 5 个时：QPS 59871（裸 Envoy 的 **60.5%**），平均延迟 1.670ms，P99 从 4.253ms 升到 6.035ms。
 - 实测结果与“每请求耗时线性叠加”的模型接近：第一个插件最贵，后续插件的边际百分比略降，但绝对延迟基本线性增加。
+
+## 一键复现脚本
+
+`scripts/` 目录里是本次实际使用的封装脚本：
+
+```bash
+./scripts/build-plugin.sh          # 构建 filter.so（glibc 2.31 兼容）
+./scripts/bench.sh                 # 压测 0/1/2/3/5 个插件
+./scripts/bench.sh 0 3 5           # 只压测指定插件数
+python3 scripts/summarize.py       # 汇总 results/*.json 成表格
+./scripts/cleanup.sh               # 清理容器与网络
+```
+
+`bench.sh` 会自动创建 `envoy-bench` Docker 网络并启动 `upstream` Nginx 容器（已存在则复用）。镜像地址可通过环境变量覆盖：`GO_IMAGE`、`ENVOY_IMAGE`、`FORTIO_IMAGE`、`NGINX_IMAGE`；压测参数可用 `DURATION`、`CONNECTIONS`、`WARMUP` 调整。脚本在 Git Bash 下用 `MSYS_NO_PATHCONV=1` + `cygpath` 处理 Docker 挂载路径。
