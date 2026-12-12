@@ -1,1 +1,31 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEJ1aWxkIHRoZSBjdXN0b20gSFROTiBiZW5jaG1hcmsgc2hhcmVkIGxpYnJhcnkgKGZtICsgMTAgbm9vcCBwbHVnaW5zICsgbmF0aXZlIHB0KS4KIwojIFRoZSBIVE5OIHNvdXJjZSBpcyBjbG9uZWQgdG8gLi4vaHRubiAocmVsYXRpdmUgdG8gd29ya3NwYWNlKS4gVGhpcyBzY3JpcHQKIyBjb3BpZXMgaHRubi1zby9tYWluLmdvIGludG8gdGhlIEhUTk4gdHJlZSBhbmQgYnVpbGRzIHdpdGggdGhlIEVudm95IDEuMzIgU0RLCiMgdXNpbmcgZ29sYW5nOjEuMjItYnVsbHNleWUsIHRoZW4gY29waWVzIHRoZSByZXN1bHRpbmcgLnNvIGJhY2sgaGVyZS4Kc2V0IC11CkhFUkU9IiQoY2QgIiQoZGlybmFtZSAiJDAiKSIgJiYgcHdkKSIKQkVOQ0hfRElSPSIkKGNkICIkSEVSRS8uLiIgJiYgcHdkKSIKV09SS1NQQUNFPSIkKGNkICIkQkVOQ0hfRElSLy4uIiAmJiBwd2QpIgpIVE5OX0RJUj0iJFdPUktTUEFDRS9odG5uIgpHT19JTUc9ImRvY2tlci5tLmRhb2Nsb3VkLmlvL2xpYnJhcnkvZ29sYW5nOjEuMjItYnVsbHNleWUiCgppZiBbICEgLWQgIiRIVE5OX0RJUi9hcGkiIF07IHRoZW4KICBlY2hvICJIVE5OIHNvdXJjZSBub3QgZm91bmQgYXQgJEhUTk5fRElSIgogIGVjaG8gIkNsb25lIGl0IGZpcnN0OiBnaXQgY2xvbmUgLS1kZXB0aCAxIGh0dHBzOi8vZ2l0aHViLmNvbS9tb3NuL2h0bm4uZ2l0ICRIVE5OX0RJUiIKICBleGl0IDEKZmkKCm1rZGlyIC1wICIkSFROTl9ESVIvYmVuY2gtc28iCmNwICIkQkVOQ0hfRElSL2h0bm4tc28vbWFpbi5nbyIgIiRIVE5OX0RJUi9iZW5jaC1zby9tYWluLmdvIgpjcCAiJEJFTkNIX0RJUi9odG5uLXNvL2dvLm1vZCIgIiRIVE5OX0RJUi9iZW5jaC1zby9nby5tb2QiCgpkb2NrZXIgcnVuIC0tcm0gLXYgIiRIVE5OX0RJUjovaHRubiIgLXcgL2h0bm4vYmVuY2gtc28gXAogIC1lIEdPUFJPWFk9aHR0cHM6Ly9nb3Byb3h5LmNuLGRpcmVjdCAtZSBDR09fRU5BQkxFRD0xIFwKICAtZSBHT0ZMQUdTPS1tb2Q9bW9kIC1lIEdPV09SSz1vZmYgIiRHT19JTUciIFwKICBnbyBidWlsZCAtdGFncz1zbyAtYnVpbGRtb2RlPWMtc2hhcmVkIC1vIGh0bm4tYmVuY2guc28gLgoKY3AgIiRIVE5OX0RJUi9iZW5jaC1zby9odG5uLWJlbmNoLnNvIiAiJEJFTkNIX0RJUi9odG5uLWJlbmNoLnNvIgpscyAtbGggIiRCRU5DSF9ESVIvaHRubi1iZW5jaC5zbyIKZWNobyAiYnVpbHQgJEJFTkNIX0RJUi9odG5uLWJlbmNoLnNvIgo=
+#!/usr/bin/env bash
+# Build the custom HTNN benchmark shared library (fm + 10 noop plugins + native pt).
+#
+# The HTNN source is cloned to ../htnn (relative to workspace). This script
+# copies htnn-so/main.go into the HTNN tree and builds with the Envoy 1.32 SDK
+# using golang:1.22-bullseye, then copies the resulting .so back here.
+set -u
+HERE="$(cd "$(dirname "$0")" && pwd)"
+BENCH_DIR="$(cd "$HERE/.." && pwd)"
+WORKSPACE="$(cd "$BENCH_DIR/.." && pwd)"
+HTNN_DIR="$WORKSPACE/htnn"
+GO_IMG="docker.m.daocloud.io/library/golang:1.22-bullseye"
+
+if [ ! -d "$HTNN_DIR/api" ]; then
+  echo "HTNN source not found at $HTNN_DIR"
+  echo "Clone it first: git clone --depth 1 https://github.com/mosn/htnn.git $HTNN_DIR"
+  exit 1
+fi
+
+mkdir -p "$HTNN_DIR/bench-so"
+cp "$BENCH_DIR/htnn-so/main.go" "$HTNN_DIR/bench-so/main.go"
+cp "$BENCH_DIR/htnn-so/go.mod" "$HTNN_DIR/bench-so/go.mod"
+
+docker run --rm -v "$HTNN_DIR:/htnn" -w /htnn/bench-so \
+  -e GOPROXY=https://goproxy.cn,direct -e CGO_ENABLED=1 \
+  -e GOFLAGS=-mod=mod -e GOWORK=off "$GO_IMG" \
+  go build -tags=so -buildmode=c-shared -o htnn-bench.so .
+
+cp "$HTNN_DIR/bench-so/htnn-bench.so" "$BENCH_DIR/htnn-bench.so"
+ls -lh "$BENCH_DIR/htnn-bench.so"
+echo "built $BENCH_DIR/htnn-bench.so"
