@@ -1,1 +1,77 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIFN0cmVhbWluZyBiZW5jaG1hcmsgcnVubmVyOiBtZWFzdXJlcyBUVEZCICsgdG9rZW4gcGFjaW5nICsgRW52b3kgQ1BVLgojCiMgVXNhZ2U6CiMgICAuL3NjcmlwdHMvYmVuY2gtc3RyZWFtLnNoIDxsYWJlbD4gPGNvbmZpZy55YW1sPiA8Y29uY3VycmVuY3k+IFtkdXJhdGlvbl9zZWNdIFthdXRoXQojCiMgRXhhbXBsZXM6CiMgICAuL3NjcmlwdHMvYmVuY2gtc3RyZWFtLnNoIHB0MTAgc3RyZWFtLXB0LTEwLnlhbWwgMTAwMCA0MAojICAgLi9zY3JpcHRzL2JlbmNoLXN0cmVhbS5zaCBzcGxpdDUgc3RyZWFtLXNwbGl0LTUueWFtbCAxMDAwIDQwICJmb29uYW1lOnZhbGlkcGFzc3dvcmQiCiMKIyBQcmVyZXF1aXNpdGVzOgojICAgLSBzdHJlYW0tdXAgY29udGFpbmVyIHJ1bm5pbmcgKHNlZSBzY3JpcHRzL3N0YXJ0LXN0cmVhbS11cC5zaCkKIyAgIC0gLi9zdHJlYW0vc3RyZWFtX2NsaWVudCBMaW51eCBiaW5hcnkgYnVpbHQgKHNlZSBzdHJlYW0vUkVBRE1FKQpzZXQgLXUKCkxBQkVMPSIkezE6P2xhYmVsIHJlcXVpcmVkfSIKQ0ZHPSIkezI6P2NvbmZpZyByZXF1aXJlZH0iCkNPTkM9IiR7MzotMTAwfSIKRFVSPSIkezQ6LTQwfSIKQVVUSD0iJHs1Oi19IgoKSEVSRT0iJChjZCAiJChkaXJuYW1lICIkMCIpIiAmJiBwd2QpIgpCRU5DSF9ESVI9IiQoY2QgIiRIRVJFLy4uIiAmJiBwd2QpIgpPVVQ9IiRCRU5DSF9ESVIvcmVzdWx0cy1zdHJlYW0iCm1rZGlyIC1wICIkT1VUIgoKRU5WT1lfSU1HPSJkb2NrZXIubS5kYW9jbG91ZC5pby9lbnZveXByb3h5L2Vudm95LWNvbnRyaWI6djEuMjYuMSIKR09fSU1HPSJkb2NrZXIubS5kYW9jbG91ZC5pby9saWJyYXJ5L2dvbGFuZzoxLjIyLWJ1bGxzZXllIgoKZG9ja2VyIHJtIC1mIGVudm95LXN0cmVhbSA+L2Rldi9udWxsIDI+JjEgfHwgdHJ1ZQpkb2NrZXIgcnVuIC1kIC0tbmFtZSBlbnZveS1zdHJlYW0gLS1uZXR3b3JrIGVudm95LWJlbmNoIC0tY3B1cz0yIC0tbWVtb3J5PTRnIFwKICAtdiAiJEJFTkNIX0RJUjovZXRjL2Vudm95IiAtZSBHT0RFQlVHPWNnb2NoZWNrPTAgXAogICIkRU5WT1lfSU1HIiBlbnZveSAtLWNvbmN1cnJlbmN5IDIgLWMgIi9ldGMvZW52b3kvJENGRyIgPi9kZXYvbnVsbCAyPiYxCnNsZWVwIDYKCmFsaXZlPSQoZG9ja2VyIGluc3BlY3QgLWYgJ3t7LlN0YXRlLlJ1bm5pbmd9fScgZW52b3ktc3RyZWFtIDI+L2Rldi9udWxsKQppZiBbICIkYWxpdmUiICE9ICJ0cnVlIiBdOyB0aGVuCiAgZWNobyAiTk9UIFJVTk5JTkc6ICRMQUJFTCIKICBkb2NrZXIgbG9ncyBlbnZveS1zdHJlYW0gMj4mMSB8IGdyZXAgLWlFICdwYW5pY3xmYXRhbCcgfCB0YWlsIC01CiAgZG9ja2VyIHJtIC1mIGVudm95LXN0cmVhbSA+L2Rldi9udWxsIDI+JjEgfHwgdHJ1ZQogIGV4aXQgMgpmaQoKIyBDUFUgc2FtcGxlciAoMSBIeikKQ1BVX0ZJTEU9IiRPVVQvJHtMQUJFTH1fY3B1LnR4dCIKOiA+ICIkQ1BVX0ZJTEUiCiggd2hpbGUgOjsgZG8KICAgIGRvY2tlciBzdGF0cyBlbnZveS1zdHJlYW0gLS1uby1zdHJlYW0gLS1mb3JtYXQgJ3t7LkNQVVBlcmN9fScgMj4vZGV2L251bGwgPj4gIiRDUFVfRklMRSIKICAgIHNsZWVwIDEKICBkb25lICkgJgpTUD0kIQoKQVVUSEFSRz0oKQppZiBbIC1uICIkQVVUSCIgXTsgdGhlbiBBVVRIQVJHPSgtYXV0aCAiJEFVVEgiKTsgZmkKCmRvY2tlciBydW4gLS1ybSAtLW5ldHdvcmsgZW52b3ktYmVuY2ggLXYgIiRCRU5DSF9ESVIvc3RyZWFtOi9hcHAiIC13IC9hcHAgIiRHT19JTUciIFwKICAuL3N0cmVhbV9jbGllbnQgLXVybCAiaHR0cDovL2Vudm95LXN0cmVhbToxMDAwMC9zdHJlYW0iIFwKICAtYyAiJENPTkMiIC10ICIke0RVUn1zIiAiJHtBVVRIQVJHW0BdfSIgLW91dCAvYXBwL19yZXN1bHQuanNvbiA+L2Rldi9udWxsIDI+JjEKCmtpbGwgJFNQIDI+L2Rldi9udWxsIHx8IHRydWUKd2FpdCAkU1AgMj4vZGV2L251bGwgfHwgdHJ1ZQoKY3AgIiRCRU5DSF9ESVIvc3RyZWFtL19yZXN1bHQuanNvbiIgIiRPVVQvJHtMQUJFTH0uanNvbiIgMj4vZGV2L251bGwgfHwgZWNobyAne30nID4gIiRPVVQvJHtMQUJFTH0uanNvbiIKcm0gLWYgIiRCRU5DSF9ESVIvc3RyZWFtL19yZXN1bHQuanNvbiIKCkNQVT0kKHB5dGhvbjMgLWMgIgppbXBvcnQgc3RhdGlzdGljcwp2PVtmbG9hdCh4LnN0cmlwKCkucnN0cmlwKCclJykpIGZvciB4IGluIG9wZW4oJyRDUFVfRklMRScpIGlmIHguc3RyaXAoKS5lbmRzd2l0aCgnJScpXQpwcmludCgnYXZnPSUuMWYlJSBtYXg9JS4xZiUlJyAlIChzdGF0aXN0aWNzLm1lYW4odikgaWYgdiBlbHNlIDAsIG1heCh2KSBpZiB2IGVsc2UgMCkpCiIpCnB5dGhvbjMgLWMgIgppbXBvcnQganNvbgpkPWpzb24ubG9hZChvcGVuKCckT1VULyR7TEFCRUx9Lmpzb24nKSkKcHJpbnQoJyRMQUJFTCAgY3B1PSRDUFUgIGRvbmU9JXMgZXJyPSVzIHR0ZmJfYXZnPSUuMWZtcyB0dGZiX3A1MD0lLjFmbXMgaW50ZXJfdG9rZW49JS4xZm1zJyAlICgKICBkLmdldCgnY29tcGxldGVkJyksIGQuZ2V0KCdlcnJvcnMnKSwgZC5nZXQoJ3R0ZmJfYXZnX21zJywwKSwgZC5nZXQoJ3R0ZmJfcDUwX21zJywwKSwgZC5nZXQoJ2ludGVyX3Rva2VuX2F2Z19tcycsMCkpKQoiCmRvY2tlciBybSAtZiBlbnZveS1zdHJlYW0gPi9kZXYvbnVsbCAyPiYxIHx8IHRydWUK
+#!/usr/bin/env bash
+# Streaming benchmark runner: measures TTFB + token pacing + Envoy CPU.
+#
+# Usage:
+#   ./scripts/bench-stream.sh <label> <config.yaml> <concurrency> [duration_sec] [auth]
+#
+# Examples:
+#   ./scripts/bench-stream.sh pt10 stream-pt-10.yaml 1000 40
+#   ./scripts/bench-stream.sh split5 stream-split-5.yaml 1000 40 "fooname:validpassword"
+#
+# Prerequisites:
+#   - stream-up container running (see scripts/start-stream-up.sh)
+#   - ./stream/stream_client Linux binary built (see stream/README)
+set -u
+
+LABEL="${1:?label required}"
+CFG="${2:?config required}"
+CONC="${3:-100}"
+DUR="${4:-40}"
+AUTH="${5:-}"
+
+HERE="$(cd "$(dirname "$0")" && pwd)"
+BENCH_DIR="$(cd "$HERE/.." && pwd)"
+OUT="$BENCH_DIR/results-stream"
+mkdir -p "$OUT"
+
+ENVOY_IMG="docker.m.daocloud.io/envoyproxy/envoy-contrib:v1.26.1"
+GO_IMG="docker.m.daocloud.io/library/golang:1.22-bullseye"
+
+docker rm -f envoy-stream >/dev/null 2>&1 || true
+docker run -d --name envoy-stream --network envoy-bench --cpus=2 --memory=4g \
+  -v "$BENCH_DIR:/etc/envoy" -e GODEBUG=cgocheck=0 \
+  "$ENVOY_IMG" envoy --concurrency 2 -c "/etc/envoy/$CFG" >/dev/null 2>&1
+sleep 6
+
+alive=$(docker inspect -f '{{.State.Running}}' envoy-stream 2>/dev/null)
+if [ "$alive" != "true" ]; then
+  echo "NOT RUNNING: $LABEL"
+  docker logs envoy-stream 2>&1 | grep -iE 'panic|fatal' | tail -5
+  docker rm -f envoy-stream >/dev/null 2>&1 || true
+  exit 2
+fi
+
+# CPU sampler (1 Hz)
+CPU_FILE="$OUT/${LABEL}_cpu.txt"
+: > "$CPU_FILE"
+( while :; do
+    docker stats envoy-stream --no-stream --format '{{.CPUPerc}}' 2>/dev/null >> "$CPU_FILE"
+    sleep 1
+  done ) &
+SP=$!
+
+AUTHARG=()
+if [ -n "$AUTH" ]; then AUTHARG=(-auth "$AUTH"); fi
+
+docker run --rm --network envoy-bench -v "$BENCH_DIR/stream:/app" -w /app "$GO_IMG" \
+  ./stream_client -url "http://envoy-stream:10000/stream" \
+  -c "$CONC" -t "${DUR}s" "${AUTHARG[@]}" -out /app/_result.json >/dev/null 2>&1
+
+kill $SP 2>/dev/null || true
+wait $SP 2>/dev/null || true
+
+cp "$BENCH_DIR/stream/_result.json" "$OUT/${LABEL}.json" 2>/dev/null || echo '{}' > "$OUT/${LABEL}.json"
+rm -f "$BENCH_DIR/stream/_result.json"
+
+CPU=$(python3 -c "
+import statistics
+v=[float(x.strip().rstrip('%')) for x in open('$CPU_FILE') if x.strip().endswith('%')]
+print('avg=%.1f%% max=%.1f%%' % (statistics.mean(v) if v else 0, max(v) if v else 0))
+")
+python3 -c "
+import json
+d=json.load(open('$OUT/${LABEL}.json'))
+print('$LABEL  cpu=$CPU  done=%s err=%s ttfb_avg=%.1fms ttfb_p50=%.1fms inter_token=%.1fms' % (
+  d.get('completed'), d.get('errors'), d.get('ttfb_avg_ms',0), d.get('ttfb_p50_ms',0), d.get('inter_token_avg_ms',0)))
+"
+docker rm -f envoy-stream >/dev/null 2>&1 || true
