@@ -1,1 +1,118 @@
-IyBIVE5OIGZpbHRlciBtYW5hZ2VyIOaUtuebiiAmIOa1geW8j+WcuuaZr+W8gOmUgOWunua1i+aKpeWRigoK5pys5oql5ZGK5YyF5ZCr5LiJ57uE5paw5aKe5a6e6aqM77yaCgoxLiAqKkhUTk4gZmlsdGVyIG1hbmFnZXIg5pS255uKKirvvJpOIOS4queLrOeriyBHbyBmaWx0ZXIgdnMgMSDkuKogZmlsdGVyIG1hbmFnZXIg5YaF6YOo5rS+5Y+RIE4g5Liq5o+S5Lu2CjIuICoq5rWB5byP5Zy65pmv5LiLIOWNlSAuc28gdnMg5Y+MIC5zbyoq77ya5ZCM5bm25Y+R44CBMzBtcy90b2tlbiDDlyAxMDAwIHRva2VuIOmVv+a1geS4i+eahCBDUFUgLyDpppYgdG9rZW4g5beu5byCCjMuICoq5rWB5byP5Zy65pmv5LiL5LiN5ZCM5o+S5Lu25pWw55qEIENQVSDlvIDplIAqKu+8mk49MC8xLzUvMTAg5o+S5Lu255qE6L656ZmF5byA6ZSACgo+IOaJgOacieWunumqjOWcqCBXaW5kb3dzICsgRG9ja2VyIERlc2t0b3DvvIhMaW51eCDlvJXmk47vvIwyIENQVSAvIDRHQiDnuqbmnZ/vvInkuIrlrozmiJDjgILnu53lr7nmlbDlrZflj5cgRG9ja2VyIERlc2t0b3Ag6Jma5py65b2x5ZON77yM6YeN54K555yLKirlkIzkuIDnjq/looPkuIvnmoTnm7jlr7nlt67lvILkuI7otovlir8qKuOAggoKLS0tCgojIyDlrp7pqowgMe+8mkhUTk4gZmlsdGVyIG1hbmFnZXIg5pS255uKCgojIyMg5pa55rOV6K6+6K6h77yI5o6n5Yi25Y+Y6YeP77yJCgrkuLrlm57nrZQi55SoIGZpbHRlciBtYW5hZ2VyIOaKiuaPkuS7tuaUtuaVm+WIsOe7n+S4gCBmaWx0ZXIg6YeM5pyJ5rKh5pyJ5pS255uKIu+8jOmcgOimgeS/neivgSoq5o+S5Lu26YC76L6R5a6M5YWo55u45ZCM44CB5ZSv5LiA5Y+Y6YeP5pivIGZpbHRlciDlrp7kvovmlbAqKuOAguWBmuazle+8mgoKLSDnvJbor5HkuIDkuKroh6rlrprkuYkgYC5zb2DvvIhgaHRubi1iZW5jaC5zb2DvvIzln7rkuo4gSFROTiBhcGkgKyBFbnZveSAxLjMyIFNES++8ie+8jOWQjOaXtuazqOWGjO+8mgogIC0gYHB0YO+8muWOn+eUnyBnb2xhbmcgcGFzcy10aHJvdWdoIGZpbHRlcu+8iOaXqeWJjeWfuuWHhueUqOeahOmCo+enje+8iQogIC0gYGZtYO+8mkhUTk4gZmlsdGVyIG1hbmFnZXIKICAtIGBub29wMS4ubm9vcDEwYO+8mjEwIOS4que7p+aJvyBgUGFzc1Rocm91Z2hGaWx0ZXJg44CB5LuA5LmI6YO95LiN5YGa55qE5o+S5Lu2Ci0g5LiJ57uE6YWN572u5ZyoKirlkIzkuIAgRW52b3kgMS4zMuOAgeWQjOS4gCAuc28qKiDkuIvov5DooYzvvJoKICAtICoqcHQtTioq77yaTiDkuKrni6znq4sgYGVudm95LmZpbHRlcnMuaHR0cC5nb2xhbmdg77yIcGx1Z2luIGBwdGDvvInigJTigJQg5qih5oufIuWcqCBjaGFpbiDph4zloIYgTiDkuKogZmlsdGVyIgogIC0gKipmbS1OKirvvJoxIOS4qiBmaWx0ZXLvvIhwbHVnaW4gYGZtYO+8ie+8jOWGhemDqCBgcGx1Z2luc2Ag5pWw57uE5ZCrIE4g5LiqIG5vb3Ag4oCU4oCUIEhUTk4g6LSj5Lu76ZO+5pS25pWbCiAgLSAqKmJhcmUqKu+8muaXoCBnb2xhbmcgZmlsdGVyCgo+IOazqOaEj++8mkhUTk4g5Y+q5pSv5oyBIEVudm95IOKJpTEuMjnvvIhidWlsZCB0YWcgYGVudm95MS4yOWAv6buY6K6kIDEuMzLvvInvvIzmnKznu4Tkvb/nlKggYGVudm95OmNvbnRyaWItdjEuMzIuMGDjgIJub29wIOaPkuS7tuacquWjsOaYjiBgTm9uQmxvY2tpbmdQaGFzZXNg77yM5Zug5q2k5q+P5Liq5o+S5Lu25q+P6Zi25q616YO95Lya6LW3IGdvcm91dGluZSArIOi3qOe6v+eoi+Wbnuiwg++8jOi/meaYryBIVE5OIOeahOm7mOiupO+8iOmdnuS8mOWMlu+8iei3r+W+hOOAggoKIyMjIOe7k+aenO+8iDUwIOW5tuWPke+8jOeos+Wumue7hO+8m+WNleS9jSBRUFMgLyDlubPlnYcgUlTvvIkKCnwg5o+S5Lu25pWwIE4gfCBiYXJlIHwgcHQtTu+8iE4g5Liq54us56uLIGZpbHRlcu+8iSB8IGZtLU7vvIgxIOS4qiBmbSDmtL7lj5EgTu+8iSB8IGZtIHZzIHB0IHwKfC0tLTp8LS0tOnwtLS06fC0tLTp8LS0tOnwKfCAxIHwg4oCUIHwgMzk1NjcgLyAxLjI2M21zIHwgMzI3MjMgLyAxLjUyOG1zIHwgKiotMTclKiogfAp8IDUgfCDigJQgfCAyNzk1NSAvIDEuNzg4bXMgfCAyMzczNCAvIDIuMTA2bXMgfCAqKi0xNSUqKiB8CnwgMTAgfCDigJQgfCAyMDkxNiAvIDIuMzkwbXMgfCB+MTgwMDAgLyB+Mi44bXMqIHwgfi0xNCUgfAoKXCogZm0tMTAg5Zyo6K+l546v5aKD5LiL5LiN56iz5a6a77yM5aSa5qyh5Ye6546w5q616ZSZ6K+v77yI6KeB5LiL77yJ77yM5pWw5a2X5Y+W5oiQ5Yqf6L+Q6KGM55qE5LiA5qyh77yM5LuF5L6b5Y+C6ICD44CCCgojIyMg5YWz6ZSu5Y+R546wCgoxLiAqKuWcqOi/meS4qiLnqbrmj5Lku7Yi5Z+65YeG6YeM77yMSFROTiBmaWx0ZXIgbWFuYWdlciDlubbmsqHmnInmr5TloIYgTiDkuKrljp/nlJ8gZmlsdGVyIOabtOW/q++8jOWPjeiAjOaFoue6piAxNSXjgIIqKiDljp/lm6DmmK/vvJoKICAgLSBub29wIOaPkuS7tuayoeWjsOaYjiBgTm9uQmxvY2tpbmdQaGFzZXMoKWDvvIxIVE5OIOm7mOiupOavj+S4quaPkuS7tuavj+mYtuautemDvei1tyBnb3JvdXRpbmXvvIzlrozmiJDlkI7lho0gYHBvc3RgIOWbniBFbnZveSB3b3JrZXIg57q/56iL77yM6L+Z6YOo5YiG5byA6ZSA6L+c6LaF5Y6f55SfIHBhc3MtdGhyb3VnaCBmaWx0ZXIg55qE6L+R5LmO6Zu25oiQ5pys77ybCiAgIC0gZmlsdGVyIG1hbmFnZXIg6Ieq6Lqr6L+Y5pyJIGBzeW5jLlBvb2xgIOWPluWvueixoeOAgeWPjeWwhOajgOafpeaWueazleaYr+WQpuimhuWGmeOAgWhlYWRlciBHbyDkvqfnvJPlrZjnrYnlm7rlrprmiJDmnKzjgIIKMi4gKipIVE5OIOeahOaUtuebiuS4jeWcqCLnqbrmj5Lku7bot5HliIYi77yM6ICM5Zyo5Lik54K5KirvvJoKICAgLSAqKuaetuaehOaUtuebiioq77ya5oqKIE4g5Liq5o+S5Lu25pS26L+bIDEg5LiqIGZpbHRlcu+8jOWPqui3qOS4gOasoSBjZ28g6L6555WM77yb55yf5a6e5Lia5Yqh6YeM5o+S5Lu25pyJ6YC76L6R5pe277yMTiDkuKrni6znq4sgZmlsdGVyIOeahOi+uemZhSBjZ28g5oiQ5pys5Lya6KKr5pS+5aSn77yM6ICMIGZtIOWGhemDqOaYryBHbyDlh73mlbDosIPnlKjjgIIKICAgLSAqKuWPr+aOp+S8mOWMlioq77ya57uZ5o+S5Lu25aOw5piOIGBOb25CbG9ja2luZ1BoYXNlcygpYO+8iOWmgiBFbmNvZGVIZWFkZXJzL0VuY29kZURhdGHvvInlkI7vvIzov5nkupvpmLbmrrXnm7TmjqXlnKggd29ya2VyIOe6v+eoi+WQjOatpeaJp+ihjOOAgeS4jei1tyBnb3JvdXRpbmXvvIzog73miorkuIrpnaLnmoQgMTUlIOW3rui3neaKueW5s+eUmuiHs+WPjei2heOAguacrOasoeS9v+eUqOeahCBub29wIOaPkuS7tuaVheaEj+i1sOS6hum7mOiupOi3r+W+hO+8jOWboOatpOayoeS9k+eOsOivpeS8mOWMluOAggozLiAqKueos+WumuaAp+Wdke+8iOmHjeimge+8iSoq77yaZm0g5Zy65pmv5ZyoIEVudm95IDEuMzIg5LiL5Y+N5aSN5Ye6546wIGBTSUdTRUdWIGluIGVudm95R29GaWx0ZXJIdHRwRmluYWxpemUg4oaSIHJ1bnRpbWUuc2lnZndkYO+8jDEwIOaPkuS7tuaXtue6piAyLzMg5qaC546H5Zyo6aKE54Ot6Zi25q615bSp5rqD44CC6L+Z5pivIEdvbGFuZyBmaWx0ZXIg55qEIGNnbyDlr7nosaHnlJ/lkb3lkajmnJ8gKyBHQyBmaW5hbGl6ZSDkuI4gd29ya2VyIOe6v+eoi+S6pOS6kueahOW3suefpemXrumimO+8iGNvbnRyaWIg5LuN5Li6IFdJUO+8ieOAgnB077yI5Y6f55SfIHBhc3MtdGhyb3VnaO+8ieWcuuaZr+acquWkjeeOsOOAggoKKirnu5Porrrkv67mraMqKu+8muatpOWJjSLmj5Lku7blpJrml7blupTlkIjlubbliLDljZUgZmlsdGVyIueahOW7uuiuru+8jOS7jioq5p625p6E5ZKM56iz5a6a5oCnKirkuIrkvp3nhLbmiJDnq4vvvIjpgb/lhY0gY2dvIOi+ueeVjOmHjeWkjeOAgemBv+WFjeWkmiAuc2/vvInvvIzkvYYqKuS4jeiDveeugOWNleiupOS4uiLlkIjlubY95pu05b+rIioq4oCU4oCU5piv5ZCm5pu05b+r5Y+W5Yaz5LqO5o+S5Lu25piv5ZCm5aOw5piOIE5vbkJsb2NraW5nUGhhc2Vz44CB6YC76L6R5piv5ZCm6YeN44CC56m65o+S5Lu25Zy65pmv5LiLIEhUTk4g6buY6K6k6Lev5b6E5Y+N6ICM55Wl5oWi44CCCgojIyMg55u45YWz5paH5Lu2Ci0gc28g5rqQ56CB77yaYGh0bm4tc28vbWFpbi5nb2DvvIjms6jlhowgZm0gKyBub29wMS4uMTAgKyDljp/nlJ8gcHTvvIkKLSDphY3nva7nlJ/miJDvvJpgZ2VuX2h0bm5fY29uZmlncy5weWAKLSDljp/lp4vnu5PmnpzvvJpgcmVzdWx0cy1odG5uL2DjgIFgcmVzdWx0cy1odG5uMi9g44CBYHJlc3VsdHMtaHRubi1jNTAvYOOAgWByZXN1bHRzLWh0bm4tZm0xMC1yZXRyeS9gCgotLS0KCiMjIOa1geW8j+WcuuaZr+aWueazleiuugoKLSAqKuS4iua4uCoq77yaR28gSFRUUCBzZXJ2ZXLvvIzmr48gMzBtcyBmbHVzaCDkuIDkuKogdG9rZW7vvIzlhbEgMTAwMCB0b2tlbu+8iOe6piAzMCDnp5Iv5rWB77yJ44CCCi0gKirlrqLmiLfnq68qKu+8mkdvIOW5tuWPkeWuouaIt+err++8jOa1iyBUVEZC77yI6aaWIHRva2VuIOW7tui/n++8ieOAgeaAu+aXtumVv+OAgXRva2VuIOaVsOOAgXRva2VuIOmXtOmalOOAggotICoqQ1BVKirvvJrljovmtYvmnJ/pl7Tmr4/np5Llr7kgRW52b3kg5a655ZmoIGBkb2NrZXIgc3RhdHNgIOmHh+agt+OAggotIOaJgOaciea1i+ivlSBFbnZveSBgLS1jcHVzPTIgLS1tZW1vcnk9NGcgLS1jb25jdXJyZW5jeSAyYO+8jOS4iua4uOeLrOeri+WuueWZqOOAggoKLS0tCgojIyDlrp7pqowy77ya5rWB5byP5Zy65pmv5LiLIOWNlS5zbyB2cyDlj4wuc28KCumFjee9ruaehOaIkO+8iOW5tuWPkSAxMDAw77yMNDAg56eS77yM5q+P5rWBIDEwMDAgdG9rZW7vvInvvJoKLSAqKm1lcmdlZC1OKirvvJpOIHBhc3N0aHJvdWdoICsgTiBiYXNpYy1hdXRoIOWFqOWcqCAxIOS4qiBjb21iby5zbwotICoqc3BsaXQtTioq77yaTiBwYXNzdGhyb3VnaO+8iGZpbHRlci5zb++8iSsgTiBiYXNpYy1hdXRo77yIYmFzaWMtYXV0aC5zb++8ie+8jDIg5LiqIC5zbwoKfCDlnLrmma8gfCDmj5Lku7bmnoTmiJAgfCAuc28g5pWwIHwgQ1BVIGF2Z++8iDMg5qyh77yJIHwgVFRGQiBQNTAgfCB0b2tlbiDpl7TpmpQgfAp8LS0tfC0tLXwtLS06fC0tLTp8LS0tOnwtLS06fAp8IG1lcmdlZC0xIHwgMXB0KzFiYSB8IDEgfCA0MS4zJSB8IDM0LjFtcyB8IDMyLjhtcyB8Cnwgc3BsaXQtMSB8IOWQjOS4iiB8IDIgfCA0Ni44JSB8IDI0LjNtcyB8IDMyLjdtcyB8CnwgbWVyZ2VkLTUgfCA1cHQrNWJhIHwgMSB8IDU4Ljkl77yINTguNi81NS43LzU5LjHvvIkgfCAyMy0zMG1zIHwgMzIuN21zIHwKfCBzcGxpdC01IHwg5ZCM5LiKIHwgMiB8IDYzLjEl77yINjEuMS81OC43LzY2LjDvvIkgfCAyMi00MG1zIHwgMzIuN21zIHwKCioq57uT6K66KirvvJoKLSDlj4wgLnNvIOeahCBDUFUg5byA6ZSA56iz5a6a5q+U5Y2VIC5zbyDpq5jnuqYgKio0LTUg5Liq55m+5YiG54K5KirvvIgxIOaPkuS7tiArNS41cHDvvIw1IOaPkuS7tiArNC4ycHDvvInvvIzkuI7kuYvliY3pnZ7mtYHlvI/lrp7pqozvvIjlkJ7lkJAgLTUl77yJ5LiA6Ie044CCCi0g5Y6f5Zug77ya5Lik5aWXIEdvIHJ1bnRpbWUgLyDosIPluqblmaggLyBHQ++8jOavj+ivt+axguWkmuS4gOWxgiBjZ28g5b6A6L+U5LiO6Leo57q/56iL5Zue6LCD77yMaGVhZGVyIOe8k+WtmOaXoOazlei3qCAuc28g5YWx5Lqr44CCCi0gKip0b2tlbiDpl7TpmpTmgZLkuLogMzIuNy0zMi44bXMqKu+8iOKJiOS4iua4uCAzMG1zICsg572R57ucL+e8k+WGsu+8ie+8jOS4jiAuc28g5pWw6YeP5peg5YWz4oCU4oCU6K+05piOIGZpbHRlciDlvIDplIDpm4bkuK3lnKgqKummluWtl+iKguWSjCBDUFUqKu+8jOS4jeaUueWPmOa1geW8jyB0b2tlbiDnmoToioLlpY/jgIIKLSBUVEZCIFA1MCDms6LliqjovoPlpKfvvIjplb/lsL7vvInvvIzljZXmrKHkuI3lj6/pnaDvvJtDUFUg5piv5pu056iz5a6a55qE5a+55q+U5oyH5qCH44CCCgotLS0KCiMjIOWunumqjDPvvJrmtYHlvI/lnLrmma/kuIvkuI3lkIzmj5Lku7bmlbDnmoQgQ1BVIOW8gOmUgAoK5bm25Y+RIDEwMDDvvIw0MCDnp5LvvIzmr4/mtYEgMTAwMCB0b2tlbuOAgkNQVSBhdmfvvIgyIOasoeWPlueos+WumuWAvO+8ie+8mgoKfCDmj5Lku7bmlbAgfCBwYXNzdGhyb3VnaCBDUFUgYXZnIHwgYmFzaWMtYXV0aCBDUFUgYXZnIHwKfC0tLTp8LS0tOnwtLS06fAp8IDDvvIhiYXJl77yJIHwgMzMuNCUgfCAzMy40JSB8CnwgMSB8IDQwLjAlIC8gMzguNiUgfCA0MC4xJSB8CnwgNSB8IDUwLjclIHwgNDUuNyUgfAp8IDEwIHwgNTguMSUgLyA1OC4wJSB8IDU3LjMlIHwKCuW5tuWPkSAxMDAg57uE77yIQ1BVIOi+g+S9ju+8jOWboOS4iua4uOaIkOS4uueTtumiiO+8ie+8mgoKfCDmj5Lku7bmlbAgfCBiYXJlIHwgcHQxIHwgcHQ1IHwgcHQxMCB8CnwtLS06fC0tLTp8LS0tOnwtLS06fC0tLTp8CnwgQ1BVIGF2ZyB8IDUuNiUgfCA4LjAlIHwgOS40JSB8IDEwLjYlIHwKCioq57uT6K66KirvvJoKLSDmtYHlvI/plb/ov57mjqXkuIvvvIxDUFUg6ZqP5o+S5Lu25pWw6L+R5Ly857q/5oCn5aKe6ZW/77ya5bm25Y+RIDEwMDAg5pe2IGJhcmUgMzMlIOKGkiAxMCDkuKogcHQgNTgl77yI5q+P5o+S5Lu257qmICsyLjVwcO+8ie+8jGJhc2ljLWF1dGgg57G75Ly844CCCi0g5bm25Y+RIDEwMCDml7YgQ1BVIOWPquaciSA1LTExJe+8jOeTtumiiOWcqOS4iua4uO+8iDMwIOenki/mtYHvvInvvIxFbnZveSDlpKfpg6jliIbml7bpl7TlnKjnrYnlvoXigJTigJQqKuivtOaYjua1geW8j+WcuuaZr+eahCBmaWx0ZXIg5byA6ZSA5Y+q5pyJ5Zyo6auY5bm25Y+R5LiL5omN5pi+6JGXKirjgIIKLSAqKummliB0b2tlbiDlu7bov58qKu+8muW5tuWPkSAxMDAwIOaXtiBUVEZCIFA1MCDku44gYmFyZSAxMS41bXMg5Y2H6IezIHB0MTAgNDcuNG1z77yI5o+S5Lu25aSa5pe26aaWIHRva2VuIOaYjuaYvuWPmOaFou+8ie+8m+S9hiB0b2tlbiDpl7TpmpTlp4vnu4ggMzIuNy0zMi44bXMg5LiN5Y+Y44CCCgotLS0KCiMjIOe7vOWQiOe7k+iuugoKMS4gKirmtYHlvI8gdG9rZW4g6IqC5aWP5LiN5Y+XIGZpbHRlciDlvbHlk40qKu+8muaXoOiuuuaPkuS7tuaVsOOAgeWNlS/lj4wgLnNv44CBSFROTiDkuI7lkKbvvIx0b2tlbiDpl7TpmpTmgZLkuLogfjMyLjhtc++8iOS4iua4uCAzMG1zICsg5byA6ZSA77yJ44CCZmlsdGVyIOWPquW9seWTjSoq6aaWIHRva2VuIOW7tui/n++8iFRURkLvvIkqKuWSjCAqKkNQVSoq77yM5LiN5b2x5ZON5oyB57ut6L6T5Ye66IqC5aWP44CCCjIuICoqQ1BVIOaYr+a1geW8j+WcuuaZr+acgOWPr+mdoOeahOW8gOmUgOaMh+aghyoq77ya6ZqP5o+S5Lu25pWw57q/5oCn5aKe6ZW/77yb5Y+MIC5zbyDmr5TljZUgLnNvIOeos+WumumrmCA0LTVwcOOAggozLiAqKumrmOW5tuWPkeaJjeaUvuWkp+W3ruW8gioq77ya5bm25Y+RIDEwMCDml7YgQ1BVIOS7hSA1LTExJe+8iOS4iua4uOeTtumiiO+8ie+8jOW5tuWPkSAxMDAwIOaXtiAzMy02NiXvvIzmj5Lku7YvLnNvIOW3ruW8guaYvuiRl+OAggo0LiAqKkhUTk4gZmlsdGVyIG1hbmFnZXIg55qE5pS255uK6ZyA6KaB5q2j56Gu6YWN572uKirvvJrnqbrmj5Lku7bpu5jorqTot6/lvoTlj43ogIzmhaIgMTUl77yM6ZyA5aOw5piOIE5vbkJsb2NraW5nUGhhc2VzIOaJjeiDveWPkeaMpe+8m+WFtuecn+ato+S7t+WAvOWcqOaetuaehOaUtuaVm++8iDEg5qyhIGNnb++8ieS4juaPkuS7tuWKqOaAgee8luaOku+8jOiAjOmdnuepuui3keaAp+iDveOAguS4lCAxLjMyIOS4i+WtmOWcqOWBtuWPkSBTSUdTRUdWIOeos+WumuaAp+mjjumZqeOAggo=
+# HTNN filter manager 收益 & 流式场景开销实测报告
+
+本报告包含三组新增实验：
+
+1. **HTNN filter manager 收益**：N 个独立 Go filter vs 1 个 filter manager 内部派发 N 个插件
+2. **流式场景下 单 .so vs 双 .so**：同并发、30ms/token × 1000 token 长流下的 CPU / 首 token 差异
+3. **流式场景下不同插件数的 CPU 开销**：N=0/1/5/10 插件的边际开销
+
+> 所有实验在 Windows + Docker Desktop（Linux 引擎，2 CPU / 4GB 约束）上完成。绝对数字受 Docker Desktop 虚机影响，重点看**同一环境下的相对差异与趋势**。
+
+---
+
+## 实验 1：HTNN filter manager 收益
+
+### 方法设计（控制变量）
+
+为回答"用 filter manager 把插件收敛到统一 filter 里有没有收益"，需要保证**插件逻辑完全相同、唯一变量是 filter 实例数**。做法：
+
+- 编译一个自定义 `.so`（`htnn-bench.so`，基于 HTNN api + Envoy 1.32 SDK），同时注册：
+  - `pt`：原生 golang pass-through filter（早前基准用的那种）
+  - `fm`：HTNN filter manager
+  - `noop1..noop10`：10 个继承 `PassThroughFilter`、什么都不做的插件
+- 三组配置在**同一 Envoy 1.32、同一 .so** 下运行：
+  - **pt-N**：N 个独立 `envoy.filters.http.golang`（plugin `pt`）—— 模拟"在 chain 里堆 N 个 filter"
+  - **fm-N**：1 个 filter（plugin `fm`），内部 `plugins` 数组含 N 个 noop —— HTNN 责任链收敛
+  - **bare**：无 golang filter
+
+> 注意：HTNN 只支持 Envoy ≥1.29（build tag `envoy1.29`/默认 1.32），本组使用 `envoy:contrib-v1.32.0`。noop 插件未声明 `NonBlockingPhases`，因此每个插件每阶段都会起 goroutine + 跨线程回调，这是 HTNN 的默认（非优化）路径。
+
+### 结果（50 并发，稳定组；单位 QPS / 平均 RT）
+
+| 插件数 N | bare | pt-N（N 个独立 filter） | fm-N（1 个 fm 派发 N） | fm vs pt |
+|---:|---:|---:|---:|---:|
+| 1 | — | 39567 / 1.263ms | 32723 / 1.528ms | **-17%** |
+| 5 | — | 27955 / 1.788ms | 23734 / 2.106ms | **-15%** |
+| 10 | — | 20916 / 2.390ms | ~18000 / ~2.8ms* | ~-14% |
+
+\* fm-10 在该环境下不稳定，多次出现段错误（见下），数字取成功运行的一次，仅供参考。
+
+### 关键发现
+
+1. **在这个"空插件"基准里，HTNN filter manager 并没有比堆 N 个原生 filter 更快，反而慢约 15%。** 原因是：
+   - noop 插件没声明 `NonBlockingPhases()`，HTNN 默认每个插件每阶段都起 goroutine，完成后再 `post` 回 Envoy worker 线程，这部分开销远超原生 pass-through filter 的近乎零成本；
+   - filter manager 自身还有 `sync.Pool` 取对象、反射检查方法是否覆写、header Go 侧缓存等固定成本。
+2. **HTNN 的收益不在"空插件跑分"，而在两点**：
+   - **架构收益**：把 N 个插件收进 1 个 filter，只跨一次 cgo 边界；真实业务里插件有逻辑时，N 个独立 filter 的边际 cgo 成本会被放大，而 fm 内部是 Go 函数调用。
+   - **可控优化**：给插件声明 `NonBlockingPhases()`（如 EncodeHeaders/EncodeData）后，这些阶段直接在 worker 线程同步执行、不起 goroutine，能把上面的 15% 差距抹平甚至反超。本次使用的 noop 插件故意走了默认路径，因此没体现该优化。
+3. **稳定性坑（重要）**：fm 场景在 Envoy 1.32 下反复出现 `SIGSEGV in envoyGoFilterHttpFinalize → runtime.sigfwd`，10 插件时约 2/3 概率在预热阶段崩溃。这是 Golang filter 的 cgo 对象生命周期 + GC finalize 与 worker 线程交互的已知问题（contrib 仍为 WIP）。pt（原生 pass-through）场景未复现。
+
+**结论修正**：此前"插件多时应合并到单 filter"的建议，从**架构和稳定性**上依然成立（避免 cgo 边界重复、避免多 .so），但**不能简单认为"合并=更快"**——是否更快取决于插件是否声明 NonBlockingPhases、逻辑是否重。空插件场景下 HTNN 默认路径反而略慢。
+
+### 相关文件
+- so 源码：`htnn-so/main.go`（注册 fm + noop1..10 + 原生 pt）
+- 配置生成：`gen_htnn_configs.py`
+- 原始结果：`results-htnn/`、`results-htnn2/`、`results-htnn-c50/`、`results-htnn-fm10-retry/`
+
+---
+
+## 流式场景方法论
+
+- **上游**：Go HTTP server，每 30ms flush 一个 token，共 1000 token（约 30 秒/流）。
+- **客户端**：Go 并发客户端，测 TTFB（首 token 延迟）、总时长、token 数、token 间隔。
+- **CPU**：压测期间每秒对 Envoy 容器 `docker stats` 采样。
+- 所有测试 Envoy `--cpus=2 --memory=4g --concurrency 2`，上游独立容器。
+
+---
+
+## 实验2：流式场景下 单.so vs 双.so
+
+配置构成（并发 1000，40 秒，每流 1000 token）：
+- **merged-N**：N passthrough + N basic-auth 全在 1 个 combo.so
+- **split-N**：N passthrough（filter.so）+ N basic-auth（basic-auth.so），2 个 .so
+
+| 场景 | 插件构成 | .so 数 | CPU avg（3 次） | TTFB P50 | token 间隔 |
+|---|---|---:|---:|---:|---:|
+| merged-1 | 1pt+1ba | 1 | 41.3% | 34.1ms | 32.8ms |
+| split-1 | 同上 | 2 | 46.8% | 24.3ms | 32.7ms |
+| merged-5 | 5pt+5ba | 1 | 58.9%（58.6/55.7/59.1） | 23-30ms | 32.7ms |
+| split-5 | 同上 | 2 | 63.1%（61.1/58.7/66.0） | 22-40ms | 32.7ms |
+
+**结论**：
+- 双 .so 的 CPU 开销稳定比单 .so 高约 **4-5 个百分点**（1 插件 +5.5pp，5 插件 +4.2pp），与之前非流式实验（吞吐 -5%）一致。
+- 原因：两套 Go runtime / 调度器 / GC，每请求多一层 cgo 往返与跨线程回调，header 缓存无法跨 .so 共享。
+- **token 间隔恒为 32.7-32.8ms**（≈上游 30ms + 网络/缓冲），与 .so 数量无关——说明 filter 开销集中在**首字节和 CPU**，不改变流式 token 的节奏。
+- TTFB P50 波动较大（长尾），单次不可靠；CPU 是更稳定的对比指标。
+
+---
+
+## 实验3：流式场景下不同插件数的 CPU 开销
+
+并发 1000，40 秒，每流 1000 token。CPU avg（2 次取稳定值）：
+
+| 插件数 | passthrough CPU avg | basic-auth CPU avg |
+|---:|---:|---:|
+| 0（bare） | 33.4% | 33.4% |
+| 1 | 40.0% / 38.6% | 40.1% |
+| 5 | 50.7% | 45.7% |
+| 10 | 58.1% / 58.0% | 57.3% |
+
+并发 100 组（CPU 较低，因上游成为瓶颈）：
+
+| 插件数 | bare | pt1 | pt5 | pt10 |
+|---:|---:|---:|---:|---:|
+| CPU avg | 5.6% | 8.0% | 9.4% | 10.6% |
+
+**结论**：
+- 流式长连接下，CPU 随插件数近似线性增长：并发 1000 时 bare 33% → 10 个 pt 58%（每插件约 +2.5pp），basic-auth 类似。
+- 并发 100 时 CPU 只有 5-11%，瓶颈在上游（30 秒/流），Envoy 大部分时间在等待——**说明流式场景的 filter 开销只有在高并发下才显著**。
+- **首 token 延迟**：并发 1000 时 TTFB P50 从 bare 11.5ms 升至 pt10 47.4ms（插件多时首 token 明显变慢）；但 token 间隔始终 32.7-32.8ms 不变。
+
+---
+
+## 综合结论
+
+1. **流式 token 节奏不受 filter 影响**：无论插件数、单/双 .so、HTNN 与否，token 间隔恒为 ~32.8ms（上游 30ms + 开销）。filter 只影响**首 token 延迟（TTFB）**和 **CPU**，不影响持续输出节奏。
+2. **CPU 是流式场景最可靠的开销指标**：随插件数线性增长；双 .so 比单 .so 稳定高 4-5pp。
+3. **高并发才放大差异**：并发 100 时 CPU 仅 5-11%（上游瓶颈），并发 1000 时 33-66%，插件/.so 差异显著。
+4. **HTNN filter manager 的收益需要正确配置**：空插件默认路径反而慢 15%，需声明 NonBlockingPhases 才能发挥；其真正价值在架构收敛（1 次 cgo）与插件动态编排，而非空跑性能。且 1.32 下存在偶发 SIGSEGV 稳定性风险。
