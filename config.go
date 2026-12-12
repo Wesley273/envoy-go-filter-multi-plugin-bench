@@ -7,7 +7,7 @@ import (
 )
 
 func init() {
-	for i := 1; i <= 5; i++ {
+	for i := 1; i <= 10; i++ {
 		http.RegisterHttpFilterConfigFactory(fmt.Sprintf("passthrough%d", i), http.PassThroughFactory)
 	}
 }

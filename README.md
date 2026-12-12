@@ -104,6 +104,26 @@ python3 scripts/summarize.py
 
 每个 `envoy.filters.http.golang` 条目是一个独立 filter 实例，但共享同一个 DSO（`library_id: multi`）。Envoy 启动时设置 `GODEBUG=cgocheck=0`。
 
+## 2c4g / 10 插件 / basic-auth 扩展实验
+
+见 [REPORT-2c4g-10plugins.md](REPORT-2c4g-10plugins.md)。在 2 CPU / 4GB 内存约束下，把插件数扩到 10，并增加了带真实逻辑的 basic-auth 插件：
+
+- passthrough 10 个插件：QPS 降到裸 Envoy 的 **43.2%**
+- basic-auth 10 个插件：QPS 降到裸 Envoy 的 **37.0%**
+- 单插件的开销与公开基准中 Go1.21 的量级接近（passthrough 80.2%，basic-auth 75.4%）
+
+复现命令：
+
+```bash
+./scripts/build-basic-auth.sh          # 构建 basic-auth.so（10 个插件名）
+./scripts/bench-2c4g.sh                # 全部：pt 0/1/2/3/5/10 + ba 1/2/3/5/10
+./scripts/bench-2c4g.sh pt 0 5 10      # 只跑 passthrough 指定数量
+./scripts/bench-2c4g.sh ba 1 10        # 只跑 basic-auth 指定数量
+python3 scripts/summarize-2c4g.py      # 汇总 results-2c4g/
+```
+
+`bench-2c4g.sh` 会给 Envoy 容器加 `--cpus=2 --memory=4g` 并设 `--concurrency 2`，请求统一带 `Authorization: Basic Zm9vbmFtZTp2YWxpZHBhc3N3b3Jk`。
+
 ## 结论适用场景
 
 这些数字是**空插件框架开销**。真实业务逻辑的 CPU 消耗需要另算；不过当插件逻辑本身较重时，这部分基础开销会被摊薄。若插件数量很多，建议把多个插件合并到一个 Go filter 内部派发（如 HTNN 的 filter manager），而不是在 filter chain 里堆叠多个 `envoy.filters.http.golang`。
