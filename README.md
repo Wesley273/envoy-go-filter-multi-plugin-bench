@@ -1,14 +1,47 @@
 # envoy-go-filter-multi-plugin-bench
 
-本地实测 **Envoy Golang HTTP Filter** 挂载多个插件时的基础性能开销。
+本地实测 **Envoy Golang HTTP Filter** 挂载多个插件时的基础性能开销，只对比「裸 Envoy」和「Go 插件」两条线，不做 Lua / Wasm。
 
-插件体为空（`http.PassThroughFactory`），因此测到的是插件框架本身的成本：cgo 边界穿越、goroutine 调度、跨线程 callback、header/body 处理等，不包含业务逻辑耗时。
+- `passthrough`：插件体为空（`http.PassThroughFactory`），测的是框架本身的固定成本——cgo 边界穿越、goroutine 调度、跨线程 callback、header/body 处理等。
+- `basic-auth`：读取 `authorization` header、base64 解码、切分用户名密码并比对，每个插件独立执行一次，用来看加上真实逻辑后的变化。
 
-完整分析与原始讨论见 [REPORT.md](REPORT.md)。
+完整分析与原始数据见 [2c4g / 10 插件报告](REPORT-2c4g-10plugins.md) 和 [早期基线报告](REPORT.md)。
 
 ## 核心结论
 
-| Go 插件数 | QPS | 相对裸 Envoy | 平均 RT | P99 |
+以最新的 2c4g 约束实验为准（Envoy 1.26.1、`--concurrency 2`、容器 `--cpus=2 --memory=4g`、Fortio 100 并发打满、上游 Nginx）：
+
+| 插件数 n | Passthrough QPS | 相对裸 Envoy | Basic-auth QPS | 相对裸 Envoy |
+|---:|---:|---:|---:|---:|
+| 0 | 54867 | 100% | 54867 | 100% |
+| 1 | 44020 | 80.2% | 41349 | 75.4% |
+| 2 | 38983 | 71.0% | 37038 | 67.5% |
+| 3 | 32871 | 59.9% | 32156 | 58.6% |
+| 5 | 30710 | 56.0% | 27406 | 49.9% |
+| 10 | 23700 | 43.2% | 20322 | 37.0% |
+
+- 单 Go 插件的框架开销约 **20%**（passthrough）到 **25%**（basic-auth）吞吐。
+- 插件数线性放大开销：10 个 passthrough 只剩裸 Envoy 的 **43.2%**，10 个 basic-auth 只剩 **37.0%**；basic-auth 比 passthrough 在 10 插件时再多耗约 6 个百分点吞吐、0.7ms 平均延迟。
+- 结果符合「每请求耗时线性叠加」模型，而非「每个插件固定扣掉一个百分比」。
+- 绝对 QPS 受宿主机 / 虚机环境影响，**不可与 Linux 裸机公开数据直接横比**；同一环境下的相对趋势可信。Docker Desktop 的 CPU 配额有抖动，复测偏差约 3%~13%，结论看趋势即可。
+
+## 实验一：2c4g / 10 插件 / basic-auth（主实验）
+
+对齐常见公开基准的形态，但只关注 Go 插件与裸代理的区别。延迟明细与公开数据对照见 [REPORT-2c4g-10plugins.md](REPORT-2c4g-10plugins.md)。
+
+单插件与公开基准（阿里云 ECS 2c4g + wrk）对照：
+
+| 场景 | 公开数据 | 本次（2c4g 约束 + Fortio） |
+|---|---:|---:|
+| 裸 Envoy | 23670 / 100% | 54867 / 100% |
+| Passthrough Go | 16454 / 70%（Go1.20）；17877 / 76%（Go1.21rc） | 44020 / **80.2%** |
+| Basic-auth Go | 15445 / 65%（Go1.20）；16975 / 72%（Go1.21rc） | 41349 / **75.4%** |
+
+## 实验二：早期 4 worker 基线（5 插件，历史数据）
+
+最初一轮用 `--concurrency 4`、不限 CPU 配额，只测 passthrough，详见 [REPORT.md](REPORT.md)。
+
+| 插件数 | QPS | 相对裸 Envoy | 平均 RT | P99 |
 |---:|---:|---:|---:|---:|
 | 0 | 98989 | 100% | 1.010 ms | 4.253 ms |
 | 1 | 81876 | 82.7% | 1.221 ms | 4.996 ms |
@@ -16,18 +49,14 @@
 | 3 | 67294 | 68.0% | 1.486 ms | 5.908 ms |
 | 5 | 59871 | 60.5% | 1.670 ms | 6.035 ms |
 
-- 第一个 Go filter 代价最大：吞吐 **-17.3%**，平均延迟 **+0.211ms**。
-- 之后每增加一个 passthrough Go filter：吞吐相对上一档再降约 **9%~11%**，平均延迟增加 **0.09~0.14ms**。
-- 整体符合“每请求耗时线性叠加”模型，而不是“每个插件扣掉初始基线固定百分比”。
-
-> 注意：测试环境是 Windows + Docker Desktop Linux 引擎，绝对 QPS 不能与 Linux 裸机公开数据直接比较；同一环境下的相对趋势可信。0/1/5 插件复测偏差约 1%~2%。
+这一轮 0/1/5 插件复测偏差约 1%~2%，但因为环境约束与实验一不同，两轮绝对数字不要混用。
 
 ## 环境
 
-- Envoy：`envoyproxy/envoy-contrib:v1.26.1`，`--concurrency 4`
-- Go 插件：Go 1.21 编译的 `c-shared` 动态库，依赖 `github.com/envoyproxy/envoy v1.26.1`
-- 上游：`nginx:alpine`
-- 压测：`fortio/fortio` 1.77.0，`-c 100 -qps 0 -t 20s`
+- Docker Desktop 28.3.2，Linux engine（Windows 宿主机）
+- Envoy：`envoyproxy/envoy-contrib:v1.26.1`，Go 插件基于 `github.com/envoyproxy/envoy v1.26.1`
+- Go：1.21，以 `-buildmode=c-shared` 编译动态库
+- 上游：`nginx:alpine`；压测：`fortio/fortio` 1.77.0
 - 网络：Docker bridge `envoy-bench`
 
 **glibc 兼容性**：Envoy 1.26.1 基于 Ubuntu 20.04 / glibc 2.31。用 `golang:1.21-bookworm` 编出的 `.so` 会报 `GLIBC_2.34 not found`；必须用 `golang:1.21-bullseye`（或相同/更低 glibc）构建。
@@ -43,34 +72,26 @@ docker pull docker.m.daocloud.io/library/nginx:alpine
 docker pull docker.m.daocloud.io/fortio/fortio:latest
 ```
 
-构建插件：
+主实验（2c4g / 10 插件 / basic-auth）：
 
 ```bash
-./scripts/build-plugin.sh
+./scripts/build-plugin.sh          # 构建 passthrough filter.so（10 个插件名）
+./scripts/build-basic-auth.sh      # 构建 basic-auth.so（10 个插件名）
+./scripts/bench-2c4g.sh            # 全部：pt 0/1/2/3/5/10 + ba 1/2/3/5/10
+./scripts/bench-2c4g.sh pt 0 5 10  # 只跑 passthrough 指定数量
+./scripts/bench-2c4g.sh ba 1 10    # 只跑 basic-auth 指定数量
+python3 scripts/summarize-2c4g.py  # 汇总 results-2c4g/
 ```
 
-跑完整压测：
+`bench-2c4g.sh` 会给 Envoy 容器加 `--cpus=2 --memory=4g` 并设 `--concurrency 2`，请求统一带 `Authorization: Basic Zm9vbmFtZTp2YWxpZHBhc3N3b3Jk`。
+
+早期 4 worker 基线：
 
 ```bash
-./scripts/bench.sh
-```
-
-只跑指定插件数：
-
-```bash
-./scripts/bench.sh 0 3 5
-```
-
-汇总结果：
-
-```bash
-python3 scripts/summarize.py
-```
-
-清理：
-
-```bash
-./scripts/cleanup.sh
+./scripts/bench.sh                 # 默认 0 1 2 3 5
+./scripts/bench.sh 0 3 5           # 只跑指定插件数
+python3 scripts/summarize.py       # 汇总 results/
+./scripts/cleanup.sh               # 清理容器和网络
 ```
 
 镜像与压测参数可用环境变量覆盖：
@@ -89,41 +110,35 @@ python3 scripts/summarize.py
 
 ```text
 .
-├── REPORT.md                 # 完整实测报告
-├── config.go                 # 插件源码：一个 .so 注册 passthrough1~5
-├── go.mod / go.sum           # Go 依赖
-├── envoy-{0,1,2,3,5}.yaml    # 各插件数的 Envoy 配置
-├── results/                  # 首轮 Fortio 原始 JSON
-├── results-repeat/           # 复测原始 JSON
+├── README.md
+├── REPORT-2c4g-10plugins.md   # 主实验报告
+├── REPORT.md                  # 早期基线报告
+├── config.go / go.mod / go.sum           # passthrough 插件源码（注册 passthrough1~10）
+├── basic-auth/                           # basic-auth 插件源码（注册 basic-auth1~10）
+├── envoy-{0,1,2,3,5,10}.yaml             # passthrough 各插件数的 Envoy 配置
+├── basic-auth-{1,2,3,5,10}.yaml          # basic-auth 各插件数的 Envoy 配置
+├── results-2c4g/, results-2c4g-repeat/   # 主实验原始 JSON
+├── results/, results-repeat/             # 早期基线原始 JSON
 └── scripts/
-    ├── build-plugin.sh       # 构建 filter.so
-    ├── bench.sh              # 一键压测
-    ├── summarize.py          # 汇总结果表格
-    └── cleanup.sh            # 清理容器和网络
+    ├── build-plugin.sh / build-basic-auth.sh  # 构建两个 .so
+    ├── bench-2c4g.sh / summarize-2c4g.py      # 主实验压测与汇总
+    ├── bench.sh / summarize.py                # 早期基线压测与汇总
+    └── cleanup.sh                             # 清理容器和网络
 ```
 
-每个 `envoy.filters.http.golang` 条目是一个独立 filter 实例，但共享同一个 DSO（`library_id: multi`）。Envoy 启动时设置 `GODEBUG=cgocheck=0`。
+每个 `envoy.filters.http.golang` 条目是一个独立 filter 实例；同 `library_id` 的条目共享同一个 DSO。Envoy 启动时设置 `GODEBUG=cgocheck=0`。
 
-## 2c4g / 10 插件 / basic-auth 扩展实验
+## 关于 HTNN
 
-见 [REPORT-2c4g-10plugins.md](REPORT-2c4g-10plugins.md)。在 2 CPU / 4GB 内存约束下，把插件数扩到 10，并增加了带真实逻辑的 basic-auth 插件：
+[HTNN（Hyper Trust-Native Network）](https://github.com/mosn/htnn) 是蚂蚁集团开源、MOSN 社区的云原生网关，基于 Envoy 和 Istio，支持用 Go 扩展，官方定位是「以原生方式给 Istio / Envoy 提供无缝可扩展能力的云原生网关」（Apache-2.0）。
 
-- passthrough 10 个插件：QPS 降到裸 Envoy 的 **43.2%**
-- basic-auth 10 个插件：QPS 降到裸 Envoy 的 **37.0%**
-- 单插件的开销与公开基准中 Go1.21 的量级接近（passthrough 80.2%，basic-auth 75.4%）
+在本仓库的语境下，它值得关注的是**扩展机制**：HTNN 没有让开发者直接堆Envoy 的 `envoy.filters.http.golang`，而是在 Envoy Golang filter 之上做了一层类似 Kong / APISIX 的 **filter manager**——多个插件被收进一个 Go filter 内部按配置调度，只穿越一次 cgo 边界。它还提供插件注册机制、protobuf 配置校验、CRD（`FilterPolicy`）以及单测/集成测试框架，目的是降低 Go 插件的开发门槛。可以只用它的 data plane 来扩展 Envoy，不必整套部署。
 
-复现命令：
+这正是本仓库结论里「插件多时合并到一个 Go filter 内部派发」的现成参考实现。相关阅读：[HTNN 为什么选择 Go 扩展与 filter manager](https://segmentfault.com/a/1190000044973100)、[HTNN 插件扩展机制](https://developer.aliyun.com/article/1655664)。
 
-```bash
-./scripts/build-basic-auth.sh          # 构建 basic-auth.so（10 个插件名）
-./scripts/bench-2c4g.sh                # 全部：pt 0/1/2/3/5/10 + ba 1/2/3/5/10
-./scripts/bench-2c4g.sh pt 0 5 10      # 只跑 passthrough 指定数量
-./scripts/bench-2c4g.sh ba 1 10        # 只跑 basic-auth 指定数量
-python3 scripts/summarize-2c4g.py      # 汇总 results-2c4g/
-```
+## 适用场景建议
 
-`bench-2c4g.sh` 会给 Envoy 容器加 `--cpus=2 --memory=4g` 并设 `--concurrency 2`，请求统一带 `Authorization: Basic Zm9vbmFtZTp2YWxpZHBhc3N3b3Jk`。
-
-## 结论适用场景
-
-这些数字是**空插件框架开销**。真实业务逻辑的 CPU 消耗需要另算；不过当插件逻辑本身较重时，这部分基础开销会被摊薄。若插件数量很多，建议把多个插件合并到一个 Go filter 内部派发（如 HTNN 的 filter manager），而不是在 filter chain 里堆叠多个 `envoy.filters.http.golang`。
+- 这些数字是**空插件框架开销**和轻逻辑开销；真实业务的 CPU 消耗要另算，逻辑较重时基础开销占比会被摊薄。
+- 插件数量多时，优先合并到**一个 Go filter + 内部插件框架**（如 HTNN 的 filter manager 或自研 manager），而不是在 filter chain 里堆叠多个 `envoy.filters.http.golang`。
+- 只对特定路由生效的插件，用 per-route / per-virtualhost 配置，避免全局挂载。
+- 简单只改 header 的场景，考虑 `NonBlockingPhases` 减少不必要的 goroutine 包装；避免在插件里逐条写 access log 或按请求 `DefineMetric`。
