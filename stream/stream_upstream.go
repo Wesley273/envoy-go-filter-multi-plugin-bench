@@ -1,1 +1,80 @@
-Ly8gc3RyZWFtX3Vwc3RyZWFtLmdvIOKAlCBzdHJlYW1pbmcgdXBzdHJlYW0gZm9yIEVudm95IEdvIGZpbHRlciBiZW5jaG1hcmsuCi8vCi8vIFJlc3BvbmRzIHRvIEdFVCAvc3RyZWFtIHdpdGggY2h1bmtlZCB0cmFuc2ZlciBlbmNvZGluZzoKLy8gICAtIGVtaXRzIG9uZSAidG9rZW4iIGV2ZXJ5IC0taW50ZXJ2YWwgKGRlZmF1bHQgMzBtcykKLy8gICAtIGVtaXRzIC0tdG9rZW5zIHRva2VucyAoZGVmYXVsdCAxMDAwKSB0aGVuIGVuZHMKLy8gICAtIGZsdXNoZXMgYWZ0ZXIgZXZlcnkgdG9rZW4gc28gZWFjaCB0b2tlbiBhcnJpdmVzIGluZGVwZW5kZW50bHkKLy8gQWxzbyBzZXJ2ZXMgR0VUIC9oZWFsdGggZm9yIHJlYWRpbmVzcy4KcGFja2FnZSBtYWluCgppbXBvcnQgKAoJImZsYWciCgkiZm10IgoJImxvZyIKCSJuZXQvaHR0cCIKCSJzdHJjb252IgoJInRpbWUiCikKCmZ1bmMgbWFpbigpIHsKCXBvcnQgOj0gZmxhZy5JbnQoInBvcnQiLCA4MDgwLCAibGlzdGVuIHBvcnQiKQoJaW50ZXJ2YWwgOj0gZmxhZy5EdXJhdGlvbigiaW50ZXJ2YWwiLCAzMCp0aW1lLk1pbGxpc2Vjb25kLCAiZGVsYXkgYmV0d2VlbiB0b2tlbnMiKQoJdG9rZW5zIDo9IGZsYWcuSW50KCJ0b2tlbnMiLCAxMDAwLCAibnVtYmVyIG9mIHRva2VucyBwZXIgc3RyZWFtIikKCWZsYWcuUGFyc2UoKQoKCW11eCA6PSBodHRwLk5ld1NlcnZlTXV4KCkKCW11eC5IYW5kbGVGdW5jKCIvaGVhbHRoIiwgZnVuYyh3IGh0dHAuUmVzcG9uc2VXcml0ZXIsIHIgKmh0dHAuUmVxdWVzdCkgewoJCXcuV3JpdGVIZWFkZXIoaHR0cC5TdGF0dXNPSykKCQl3LldyaXRlKFtdYnl0ZSgib2siKSkKCX0pCgltdXguSGFuZGxlRnVuYygiL3N0cmVhbSIsIGZ1bmModyBodHRwLlJlc3BvbnNlV3JpdGVyLCByICpodHRwLlJlcXVlc3QpIHsKCQlmbHVzaGVyLCBvayA6PSB3LihodHRwLkZsdXNoZXIpCgkJaWYgIW9rIHsKCQkJaHR0cC5FcnJvcih3LCAic3RyZWFtaW5nIHVuc3VwcG9ydGVkIiwgaHR0cC5TdGF0dXNJbnRlcm5hbFNlcnZlckVycm9yKQoJCQlyZXR1cm4KCQl9CgkJdy5IZWFkZXIoKS5TZXQoIkNvbnRlbnQtVHlwZSIsICJ0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04IikKCQl3LkhlYWRlcigpLlNldCgiQ2FjaGUtQ29udHJvbCIsICJuby1jYWNoZSIpCgkJdy5IZWFkZXIoKS5TZXQoIlgtQWNjZWwtQnVmZmVyaW5nIiwgIm5vIikKCQl3LldyaXRlSGVhZGVyKGh0dHAuU3RhdHVzT0spCgkJZmx1c2hlci5GbHVzaCgpCgoJCWZvciBpIDo9IDA7IGkgPCAqdG9rZW5zOyBpKysgewoJCQkvLyB0b2tlbiBwYXlsb2FkOiBpbmRleCArIHBhZGRpbmcgc28gZWFjaCBjaHVuayBpcyBub24tdHJpdmlhbAoJCQlmbXQuRnByaW50Zih3LCAidG9rZW4tJTA0ZCAlc1xuIiwgaSwgInh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4IikKCQkJZmx1c2hlci5GbHVzaCgpCgkJCWlmIGkgPCAqdG9rZW5zLTEgewoJCQkJdGltZS5TbGVlcCgqaW50ZXJ2YWwpCgkJCX0KCQl9Cgl9KQoKCS8vIEFsbG93IG92ZXJyaWRpbmcgdG9rZW5zL2ludGVydmFsIHZpYSBxdWVyeSBmb3IgZmxleGliaWxpdHkuCgltdXguSGFuZGxlRnVuYygiL3N0cmVhbWNmZyIsIGZ1bmModyBodHRwLlJlc3BvbnNlV3JpdGVyLCByICpodHRwLlJlcXVlc3QpIHsKCQlmbHVzaGVyLCBvayA6PSB3LihodHRwLkZsdXNoZXIpCgkJaWYgIW9rIHsKCQkJaHR0cC5FcnJvcih3LCAibm8gZmx1c2hlciIsIDUwMCkKCQkJcmV0dXJuCgkJfQoJCW4gOj0gKnRva2VucwoJCWlmIHYgOj0gci5VUkwuUXVlcnkoKS5HZXQoInRva2VucyIpOyB2ICE9ICIiIHsKCQkJaWYgeCwgZXJyIDo9IHN0cmNvbnYuQXRvaSh2KTsgZXJyID09IG5pbCAmJiB4ID4gMCB7CgkJCQluID0geAoJCQl9CgkJfQoJCXcuSGVhZGVyKCkuU2V0KCJDb250ZW50LVR5cGUiLCAidGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOCIpCgkJdy5Xcml0ZUhlYWRlcihodHRwLlN0YXR1c09LKQoJCWZsdXNoZXIuRmx1c2goKQoJCWZvciBpIDo9IDA7IGkgPCBuOyBpKysgewoJCQlmbXQuRnByaW50Zih3LCAidG9rZW4tJTA0ZCAlc1xuIiwgaSwgInh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4IikKCQkJZmx1c2hlci5GbHVzaCgpCgkJCWlmIGkgPCBuLTEgewoJCQkJdGltZS5TbGVlcCgqaW50ZXJ2YWwpCgkJCX0KCQl9Cgl9KQoKCWFkZHIgOj0gZm10LlNwcmludGYoIjolZCIsICpwb3J0KQoJbG9nLlByaW50Zigic3RyZWFtIHVwc3RyZWFtIGxpc3RlbmluZyBvbiAlcywgaW50ZXJ2YWw9JXMsIHRva2Vucz0lZCIsIGFkZHIsICppbnRlcnZhbCwgKnRva2VucykKCWxvZy5GYXRhbChodHRwLkxpc3RlbkFuZFNlcnZlKGFkZHIsIG11eCkpCn0K
+// stream_upstream.go — streaming upstream for Envoy Go filter benchmark.
+//
+// Responds to GET /stream with chunked transfer encoding:
+//   - emits one "token" every --interval (default 30ms)
+//   - emits --tokens tokens (default 1000) then ends
+//   - flushes after every token so each token arrives independently
+// Also serves GET /health for readiness.
+package main
+
+import (
+	"flag"
+	"fmt"
+	"log"
+	"net/http"
+	"strconv"
+	"time"
+)
+
+func main() {
+	port := flag.Int("port", 8080, "listen port")
+	interval := flag.Duration("interval", 30*time.Millisecond, "delay between tokens")
+	tokens := flag.Int("tokens", 1000, "number of tokens per stream")
+	flag.Parse()
+
+	mux := http.NewServeMux()
+	mux.HandleFunc("/health", func(w http.ResponseWriter, r *http.Request) {
+		w.WriteHeader(http.StatusOK)
+		w.Write([]byte("ok"))
+	})
+	mux.HandleFunc("/stream", func(w http.ResponseWriter, r *http.Request) {
+		flusher, ok := w.(http.Flusher)
+		if !ok {
+			http.Error(w, "streaming unsupported", http.StatusInternalServerError)
+			return
+		}
+		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
+		w.Header().Set("Cache-Control", "no-cache")
+		w.Header().Set("X-Accel-Buffering", "no")
+		w.WriteHeader(http.StatusOK)
+		flusher.Flush()
+
+		for i := 0; i < *tokens; i++ {
+			// token payload: index + padding so each chunk is non-trivial
+			fmt.Fprintf(w, "token-%04d %s\n", i, "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx")
+			flusher.Flush()
+			if i < *tokens-1 {
+				time.Sleep(*interval)
+			}
+		}
+	})
+
+	// Allow overriding tokens/interval via query for flexibility.
+	mux.HandleFunc("/streamcfg", func(w http.ResponseWriter, r *http.Request) {
+		flusher, ok := w.(http.Flusher)
+		if !ok {
+			http.Error(w, "no flusher", 500)
+			return
+		}
+		n := *tokens
+		if v := r.URL.Query().Get("tokens"); v != "" {
+			if x, err := strconv.Atoi(v); err == nil && x > 0 {
+				n = x
+			}
+		}
+		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
+		w.WriteHeader(http.StatusOK)
+		flusher.Flush()
+		for i := 0; i < n; i++ {
+			fmt.Fprintf(w, "token-%04d %s\n", i, "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx")
+			flusher.Flush()
+			if i < n-1 {
+				time.Sleep(*interval)
+			}
+		}
+	})
+
+	addr := fmt.Sprintf(":%d", *port)
+	log.Printf("stream upstream listening on %s, interval=%s, tokens=%d", addr, *interval, *tokens)
+	log.Fatal(http.ListenAndServe(addr, mux))
+}
