@@ -1,1 +1,11 @@
-bW9kdWxlIGh0bm5iZW5jaAoKZ28gMS4yMgoKcmVxdWlyZSAoCglnaXRodWIuY29tL2Vudm95cHJveHkvZW52b3kgdjEuMzIuMAoJZ29vZ2xlLmdvbGFuZy5vcmcvcHJvdG9idWYgdjEuMzYuNgoJbW9zbi5pby9odG5uL2FwaSB2MC4wLjAKKQoKcmVwbGFjZSBtb3NuLmlvL2h0bm4vYXBpID0+IC4uLy4uL2h0bm4vYXBpCg==
+module htnnbench
+
+go 1.22
+
+require (
+	github.com/envoyproxy/envoy v1.32.0
+	google.golang.org/protobuf v1.36.6
+	mosn.io/htnn/api v0.0.0
+)
+
+replace mosn.io/htnn/api => ../../htnn/api
