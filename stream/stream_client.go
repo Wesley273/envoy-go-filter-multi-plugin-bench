@@ -1,1 +1,213 @@
-Ly8gc3RyZWFtX2NsaWVudC5nbyDigJQgc3RyZWFtaW5nIGxvYWQgY2xpZW50IG1lYXN1cmluZyBUVEZCIGFuZCBpbnRlci10b2tlbiBkZWxheXMuDQovLw0KLy8gTGF1bmNoZXMgTiBjb25jdXJyZW50IHdvcmtlcnMuIEVhY2ggd29ya2VyIHJlcGVhdGVkbHk6DQovLyAgIDEuIEdFVCB0aGUgc3RyZWFtIFVSTA0KLy8gICAyLiByZWNvcmQgdGltZSB0byBmaXJzdCBieXRlIChUVEZCKSBhbmQgdGltZSB0byBmaXJzdCB0b2tlbiBsaW5lDQovLyAgIDMuIHJlYWQgYWxsIHRva2VucywgcmVjb3JkIHRvdGFsIGR1cmF0aW9uIGFuZCB0b2tlbiBjb3VudA0KLy8gICA0LiBvcHRpb25hbGx5IHBhdXNlIHRoZW4gcmVwZWF0IHVudGlsIHRoZSBkdXJhdGlvbiBidWRnZXQgZXhwaXJlcw0KLy8NCi8vIEVtaXRzIGEgSlNPTiBzdW1tYXJ5IHRvIHN0ZG91dCB3aXRoIHBlcmNlbnRpbGVzIGZvciBUVEZCLCB0b3RhbCBkdXJhdGlvbiwNCi8vIGFuZCBvdmVyYWxsIHN0cmVhbSB0aHJvdWdocHV0Lg0KcGFja2FnZSBtYWluDQoNCmltcG9ydCAoDQoJImJ1ZmlvIg0KCSJlbmNvZGluZy9qc29uIg0KCSJmbGFnIg0KCSJmbXQiDQoJIm5ldC9odHRwIg0KCSJvcyINCgkic29ydCINCgkic3RyaW5ncyINCgkic3luYyINCgkidGltZSINCikNCg0KdHlwZSByZXN1bHQgc3RydWN0IHsNCglUVEZCTVMgICAgICAgZmxvYXQ2NCBganNvbjoidHRmYl9tcyJgDQoJVG90YWxNUyAgICAgIGZsb2F0NjQgYGpzb246InRvdGFsX21zImANCglUb2tlbnMgICAgICAgaW50ICAgICBganNvbjoidG9rZW5zImANCglCeXRlcyAgICAgICAgaW50NjQgICBganNvbjoiYnl0ZXMiYA0KCUVycm9yICAgICAgICBzdHJpbmcgIGBqc29uOiJlcnJvcixvbWl0ZW1wdHkiYA0KfQ0KDQp0eXBlIHN1bW1hcnkgc3RydWN0IHsNCglVUkwgICAgICAgICAgICAgc3RyaW5nICBganNvbjoidXJsImANCglDb25jdXJyZW5jeSAgICAgaW50ICAgICBganNvbjoiY29uY3VycmVuY3kiYA0KCUR1cmF0aW9uU2VjICAgICBmbG9hdDY0IGBqc29uOiJkdXJhdGlvbl9zZWMiYA0KCUNvbXBsZXRlZCAgICAgICBpbnQ2NCAgIGBqc29uOiJjb21wbGV0ZWQiYA0KCUVycm9ycyAgICAgICAgICBpbnQ2NCAgIGBqc29uOiJlcnJvcnMiYA0KCVRvdGFsVG9rZW5zICAgICBpbnQ2NCAgIGBqc29uOiJ0b3RhbF90b2tlbnMiYA0KCVN0cmVhbXNQZXJTZWMgICBmbG9hdDY0IGBqc29uOiJzdHJlYW1zX3Blcl9zZWMiYA0KCVRva2Vuc1BlclNlYyAgICBmbG9hdDY0IGBqc29uOiJ0b2tlbnNfcGVyX3NlYyJgDQoJVFRGQkF2Z01TICAgICAgIGZsb2F0NjQgYGpzb246InR0ZmJfYXZnX21zImANCglUVEZCUDUwTVMgICAgICAgZmxvYXQ2NCBganNvbjoidHRmYl9wNTBfbXMiYA0KCVRURkJQOTBNUyAgICAgICBmbG9hdDY0IGBqc29uOiJ0dGZiX3A5MF9tcyJgDQoJVFRGQlA5OU1TICAgICAgIGZsb2F0NjQgYGpzb246InR0ZmJfcDk5X21zImANCglUb3RhbEF2Z01TICAgICAgZmxvYXQ2NCBganNvbjoidG90YWxfYXZnX21zImANCglUb3RhbFA1ME1TICAgICAgZmxvYXQ2NCBganNvbjoidG90YWxfcDUwX21zImANCglUb3RhbFA5OU1TICAgICAgZmxvYXQ2NCBganNvbjoidG90YWxfcDk5X21zImANCglJbnRlclRva2VuQXZnTVMgZmxvYXQ2NCBganNvbjoiaW50ZXJfdG9rZW5fYXZnX21zImANCn0NCg0KZnVuYyBwY3Qoc29ydGVkIFtdZmxvYXQ2NCwgcCBmbG9hdDY0KSBmbG9hdDY0IHsNCglpZiBsZW4oc29ydGVkKSA9PSAwIHsNCgkJcmV0dXJuIDANCgl9DQoJaWR4IDo9IGludChmbG9hdDY0KGxlbihzb3J0ZWQpLTEpICogcCkNCglyZXR1cm4gc29ydGVkW2lkeF0NCn0NCg0KZnVuYyBhdmcodmFscyBbXWZsb2F0NjQpIGZsb2F0NjQgew0KCWlmIGxlbih2YWxzKSA9PSAwIHsNCgkJcmV0dXJuIDANCgl9DQoJdmFyIHMgZmxvYXQ2NA0KCWZvciBfLCB2IDo9IHJhbmdlIHZhbHMgew0KCQlzICs9IHYNCgl9DQoJcmV0dXJuIHMgLyBmbG9hdDY0KGxlbih2YWxzKSkNCn0NCg0KZnVuYyBtYWluKCkgew0KCXVybCA6PSBmbGFnLlN0cmluZygidXJsIiwgImh0dHA6Ly8xMjcuMC4wLjE6MTAwMDAvc3RyZWFtIiwgInN0cmVhbSBVUkwiKQ0KCWNvbmMgOj0gZmxhZy5JbnQoImMiLCAxMDAsICJjb25jdXJyZW5jeSIpDQoJZHVyIDo9IGZsYWcuRHVyYXRpb24oInQiLCAzNSp0aW1lLlNlY29uZCwgInRlc3QgZHVyYXRpb24iKQ0KCW91dCA6PSBmbGFnLlN0cmluZygib3V0IiwgIiIsICJvdXRwdXQgSlNPTiBmaWxlIChkZWZhdWx0IHN0ZG91dCkiKQ0KCXdhcm11cCA6PSBmbGFnLkR1cmF0aW9uKCJ3YXJtdXAiLCAwLCAid2FybXVwIGR1cmF0aW9uIGJlZm9yZSBtZWFzdXJpbmciKQ0KCWF1dGggOj0gZmxhZy5TdHJpbmcoImF1dGgiLCAiIiwgIkJhc2ljIGF1dGggY3JlZGVudGlhbHMgKHVzZXI6cGFzcyksIHNlbnQgYXMgQXV0aG9yaXphdGlvbiBoZWFkZXIiKQ0KCWZsYWcuUGFyc2UoKQ0KDQoJY2xpZW50IDo9ICZodHRwLkNsaWVudHsNCgkJVHJhbnNwb3J0OiAmaHR0cC5UcmFuc3BvcnR7DQoJCQlNYXhJZGxlQ29ubnNQZXJIb3N0OiAqY29uYyArIDEwLA0KCQkJTWF4Q29ubnNQZXJIb3N0OiAgICAgMCwNCgkJfSwNCgkJVGltZW91dDogMCwNCgl9DQoNCglkb0dldCA6PSBmdW5jKHUgc3RyaW5nKSAoKmh0dHAuUmVzcG9uc2UsIGVycm9yKSB7DQoJCXJlcSwgZXJyIDo9IGh0dHAuTmV3UmVxdWVzdCgiR0VUIiwgdSwgbmlsKQ0KCQlpZiBlcnIgIT0gbmlsIHsNCgkJCXJldHVybiBuaWwsIGVycg0KCQl9DQoJCWlmICphdXRoICE9ICIiIHsNCgkJCXJlcS5TZXRCYXNpY0F1dGgoc3RyaW5ncy5TcGxpdE4oKmF1dGgsICI6IiwgMilbMF0sIHN0cmluZ3MuU3BsaXROKCphdXRoLCAiOiIsIDIpWzFdKQ0KCQl9DQoJCXJldHVybiBjbGllbnQuRG8ocmVxKQ0KCX0NCg0KCXN0b3AgOj0gdGltZS5Ob3coKS5BZGQoKmR1cikNCglzdGFydE1lYXN1cmUgOj0gdGltZS5Ob3coKS5BZGQoKndhcm11cCkNCgl2YXIgd2cgc3luYy5XYWl0R3JvdXANCgl2YXIgbXUgc3luYy5NdXRleA0KCXJlc3VsdHMgOj0gbWFrZShbXXJlc3VsdCwgMCwgKmNvbmMqNCkNCg0KCWZvciB3IDo9IDA7IHcgPCAqY29uYzsgdysrIHsNCgkJd2cuQWRkKDEpDQoJCWdvIGZ1bmMoKSB7DQoJCQlkZWZlciB3Zy5Eb25lKCkNCgkJCWZvciB0aW1lLk5vdygpLkJlZm9yZShzdG9wKSB7DQoJCQkJcmVxU3RhcnQgOj0gdGltZS5Ob3coKQ0KCQkJCXJlc3AsIGVyciA6PSBkb0dldCgqdXJsKQ0KCQkJCWlmIGVyciAhPSBuaWwgew0KCQkJCQltdS5Mb2NrKCkNCgkJCQkJcmVzdWx0cyA9IGFwcGVuZChyZXN1bHRzLCByZXN1bHR7RXJyb3I6IGVyci5FcnJvcigpfSkNCgkJCQkJbXUuVW5sb2NrKCkNCgkJCQkJdGltZS5TbGVlcCgxMDAgKiB0aW1lLk1pbGxpc2Vjb25kKQ0KCQkJCQljb250aW51ZQ0KCQkJCX0NCgkJCQl2YXIgdHRmYiB0aW1lLkR1cmF0aW9uDQoJCQkJdmFyIHRvdGFsIHRpbWUuRHVyYXRpb24NCgkJCQl2YXIgdG9rZW5zIGludA0KCQkJCXZhciBieXRlcyBpbnQ2NA0KCQkJCXJlYWRlciA6PSBidWZpby5OZXdSZWFkZXIocmVzcC5Cb2R5KQ0KCQkJCWZpcnN0IDo9IHRydWUNCgkJCQlmb3Igew0KCQkJCQlsaW5lLCBlcnIgOj0gcmVhZGVyLlJlYWRTdHJpbmcoJ1xuJykNCgkJCQkJaWYgbGVuKGxpbmUpID4gMCB7DQoJCQkJCQlub3cgOj0gdGltZS5Ob3coKQ0KCQkJCQkJYnl0ZXMgKz0gaW50NjQobGVuKGxpbmUpKQ0KCQkJCQkJaWYgZmlyc3Qgew0KCQkJCQkJCXR0ZmIgPSBub3cuU3ViKHJlcVN0YXJ0KQ0KCQkJCQkJCWZpcnN0ID0gZmFsc2UNCgkJCQkJCX0NCgkJCQkJCWlmIGxlbihsaW5lKSA+PSA1ICYmIGxpbmVbOjVdID09ICJ0b2tlbiIgew0KCQkJCQkJCXRva2VucysrDQoJCQkJCQl9DQoJCQkJCX0NCgkJCQkJaWYgZXJyICE9IG5pbCB7DQoJCQkJCQlicmVhaw0KCQkJCQl9DQoJCQkJfQ0KCQkJCXJlc3AuQm9keS5DbG9zZSgpDQoJCQkJdG90YWwgPSB0aW1lLlNpbmNlKHJlcVN0YXJ0KQ0KCQkJCW11LkxvY2soKQ0KCQkJCXJlc3VsdHMgPSBhcHBlbmQocmVzdWx0cywgcmVzdWx0ew0KCQkJCQlUVEZCTVM6ICBmbG9hdDY0KHR0ZmIuTWljcm9zZWNvbmRzKCkpIC8gMTAwMC4wLA0KCQkJCQlUb3RhbE1TOiBmbG9hdDY0KHRvdGFsLk1pY3Jvc2Vjb25kcygpKSAvIDEwMDAuMCwNCgkJCQkJVG9rZW5zOiAgdG9rZW5zLA0KCQkJCQlCeXRlczogICBieXRlcywNCgkJCQl9KQ0KCQkJCW11LlVubG9jaygpDQoJCQl9DQoJCX0oKQ0KCX0NCgl3Zy5XYWl0KCkNCg0KCS8vIEJ1aWxkIHN1bW1hcnkgZnJvbSByZXN1bHRzIGNvbXBsZXRlZCBhZnRlciBtZWFzdXJlbWVudCBzdGFydC4NCgl2YXIgdHRmYnMsIHRvdGFscyBbXWZsb2F0NjQNCgl2YXIgY29tcGxldGVkLCBlcnJvcnMsIHRvdGFsVG9rZW5zIGludDY0DQoJdmFyIHN1bVRvdGFsVGltZSBmbG9hdDY0DQoJdmFyIHN1bUludGVyVG9rZW4gZmxvYXQ2NA0KCXZhciBpbnRlckNvdW50IGludDY0DQoJZm9yIF8sIHIgOj0gcmFuZ2UgcmVzdWx0cyB7DQoJCWlmIHIuRXJyb3IgIT0gIiIgew0KCQkJZXJyb3JzKysNCgkJCWNvbnRpbnVlDQoJCX0NCgkJY29tcGxldGVkKysNCgkJdG90YWxUb2tlbnMgKz0gaW50NjQoci5Ub2tlbnMpDQoJCXR0ZmJzID0gYXBwZW5kKHR0ZmJzLCByLlRURkJNUykNCgkJdG90YWxzID0gYXBwZW5kKHRvdGFscywgci5Ub3RhbE1TKQ0KCQlzdW1Ub3RhbFRpbWUgKz0gci5Ub3RhbE1TDQoJCWlmIHIuVG9rZW5zID4gMSAmJiByLlRvdGFsTVMgPiByLlRURkJNUyB7DQoJCQkvLyBpbnRlci10b2tlbiBhdmcgPSAodG90YWwgLSB0dGZiKSAvICh0b2tlbnMgLSAxKQ0KCQkJc3VtSW50ZXJUb2tlbiArPSAoci5Ub3RhbE1TIC0gci5UVEZCTVMpIC8gZmxvYXQ2NChyLlRva2Vucy0xKQ0KCQkJaW50ZXJDb3VudCsrDQoJCX0NCgl9DQoJc29ydC5GbG9hdDY0cyh0dGZicykNCglzb3J0LkZsb2F0NjRzKHRvdGFscykNCg0KCWVsYXBzZWQgOj0gKmR1ciAtICp3YXJtdXANCglzIDo9IHN1bW1hcnl7DQoJCVVSTDogICAgICAgICAgICAgKnVybCwNCgkJQ29uY3VycmVuY3k6ICAgICAqY29uYywNCgkJRHVyYXRpb25TZWM6ICAgICBlbGFwc2VkLlNlY29uZHMoKSwNCgkJQ29tcGxldGVkOiAgICAgICBjb21wbGV0ZWQsDQoJCUVycm9yczogICAgICAgICAgZXJyb3JzLA0KCQlUb3RhbFRva2VuczogICAgIHRvdGFsVG9rZW5zLA0KCQlUVEZCQXZnTVM6ICAgICAgIGF2Zyh0dGZicyksDQoJCVRURkJQNTBNUzogICAgICAgcGN0KHR0ZmJzLCAwLjUwKSwNCgkJVFRGQlA5ME1TOiAgICAgICBwY3QodHRmYnMsIDAuOTApLA0KCQlUVEZCUDk5TVM6ICAgICAgIHBjdCh0dGZicywgMC45OSksDQoJCVRvdGFsQXZnTVM6ICAgICAgYXZnKHRvdGFscyksDQoJCVRvdGFsUDUwTVM6ICAgICAgcGN0KHRvdGFscywgMC41MCksDQoJCVRvdGFsUDk5TVM6ICAgICAgcGN0KHRvdGFscywgMC45OSksDQoJCUludGVyVG9rZW5BdmdNUzogc3VtSW50ZXJUb2tlbiAvIGZsb2F0NjQobWF4KGludGVyQ291bnQsIDEpKSwNCgl9DQoJaWYgZWxhcHNlZC5TZWNvbmRzKCkgPiAwIHsNCgkJcy5TdHJlYW1zUGVyU2VjID0gZmxvYXQ2NChjb21wbGV0ZWQpIC8gZWxhcHNlZC5TZWNvbmRzKCkNCgkJcy5Ub2tlbnNQZXJTZWMgPSBmbG9hdDY0KHRvdGFsVG9rZW5zKSAvIGVsYXBzZWQuU2Vjb25kcygpDQoJfQ0KCV8gPSBzdGFydE1lYXN1cmUNCg0KCWRhdGEsIF8gOj0ganNvbi5NYXJzaGFsSW5kZW50KHMsICIiLCAiICAiKQ0KCWlmICpvdXQgIT0gIiIgew0KCQlvcy5Xcml0ZUZpbGUoKm91dCwgZGF0YSwgMDY0NCkNCgkJZm10LlByaW50Zigid3JvdGUgJXNcbiIsICpvdXQpDQoJfSBlbHNlIHsNCgkJZm10LlByaW50bG4oc3RyaW5nKGRhdGEpKQ0KCX0NCn0NCg==
+// stream_client.go — streaming load client measuring TTFB and inter-token delays.
+//
+// Launches N concurrent workers. Each worker repeatedly:
+//   1. GET the stream URL
+//   2. record time to first byte (TTFB) and time to first token line
+//   3. read all tokens, record total duration and token count
+//   4. optionally pause then repeat until the duration budget expires
+//
+// Emits a JSON summary to stdout with percentiles for TTFB, total duration,
+// and overall stream throughput.
+package main
+
+import (
+	"bufio"
+	"encoding/json"
+	"flag"
+	"fmt"
+	"net/http"
+	"os"
+	"sort"
+	"strings"
+	"sync"
+	"time"
+)
+
+type result struct {
+	TTFBMS       float64 `json:"ttfb_ms"`
+	TotalMS      float64 `json:"total_ms"`
+	Tokens       int     `json:"tokens"`
+	Bytes        int64   `json:"bytes"`
+	Error        string  `json:"error,omitempty"`
+}
+
+type summary struct {
+	URL             string  `json:"url"`
+	Concurrency     int     `json:"concurrency"`
+	DurationSec     float64 `json:"duration_sec"`
+	Completed       int64   `json:"completed"`
+	Errors          int64   `json:"errors"`
+	TotalTokens     int64   `json:"total_tokens"`
+	StreamsPerSec   float64 `json:"streams_per_sec"`
+	TokensPerSec    float64 `json:"tokens_per_sec"`
+	TTFBAvgMS       float64 `json:"ttfb_avg_ms"`
+	TTFBP50MS       float64 `json:"ttfb_p50_ms"`
+	TTFBP90MS       float64 `json:"ttfb_p90_ms"`
+	TTFBP99MS       float64 `json:"ttfb_p99_ms"`
+	TotalAvgMS      float64 `json:"total_avg_ms"`
+	TotalP50MS      float64 `json:"total_p50_ms"`
+	TotalP99MS      float64 `json:"total_p99_ms"`
+	InterTokenAvgMS float64 `json:"inter_token_avg_ms"`
+}
+
+func pct(sorted []float64, p float64) float64 {
+	if len(sorted) == 0 {
+		return 0
+	}
+	idx := int(float64(len(sorted)-1) * p)
+	return sorted[idx]
+}
+
+func avg(vals []float64) float64 {
+	if len(vals) == 0 {
+		return 0
+	}
+	var s float64
+	for _, v := range vals {
+		s += v
+	}
+	return s / float64(len(vals))
+}
+
+func main() {
+	url := flag.String("url", "http://127.0.0.1:10000/stream", "stream URL")
+	conc := flag.Int("c", 100, "concurrency")
+	dur := flag.Duration("t", 35*time.Second, "test duration")
+	out := flag.String("out", "", "output JSON file (default stdout)")
+	warmup := flag.Duration("warmup", 0, "warmup duration before measuring")
+	auth := flag.String("auth", "", "Basic auth credentials (user:pass), sent as Authorization header")
+	flag.Parse()
+
+	client := &http.Client{
+		Transport: &http.Transport{
+			MaxIdleConnsPerHost: *conc + 10,
+			MaxConnsPerHost:     0,
+		},
+		Timeout: 0,
+	}
+
+	doGet := func(u string) (*http.Response, error) {
+		req, err := http.NewRequest("GET", u, nil)
+		if err != nil {
+			return nil, err
+		}
+		if *auth != "" {
+			req.SetBasicAuth(strings.SplitN(*auth, ":", 2)[0], strings.SplitN(*auth, ":", 2)[1])
+		}
+		return client.Do(req)
+	}
+
+	stop := time.Now().Add(*dur)
+	startMeasure := time.Now().Add(*warmup)
+	var wg sync.WaitGroup
+	var mu sync.Mutex
+	results := make([]result, 0, *conc*4)
+
+	for w := 0; w < *conc; w++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			for time.Now().Before(stop) {
+				reqStart := time.Now()
+				resp, err := doGet(*url)
+				if err != nil {
+					mu.Lock()
+					results = append(results, result{Error: err.Error()})
+					mu.Unlock()
+					time.Sleep(100 * time.Millisecond)
+					continue
+				}
+				var ttfb time.Duration
+				var total time.Duration
+				var tokens int
+				var bytes int64
+				reader := bufio.NewReader(resp.Body)
+				first := true
+				for {
+					line, err := reader.ReadString('\n')
+					if len(line) > 0 {
+						now := time.Now()
+						bytes += int64(len(line))
+						if first {
+							ttfb = now.Sub(reqStart)
+							first = false
+						}
+						if len(line) >= 5 && line[:5] == "token" {
+							tokens++
+						}
+					}
+					if err != nil {
+						break
+					}
+				}
+				resp.Body.Close()
+				total = time.Since(reqStart)
+				mu.Lock()
+				results = append(results, result{
+					TTFBMS:  float64(ttfb.Microseconds()) / 1000.0,
+					TotalMS: float64(total.Microseconds()) / 1000.0,
+					Tokens:  tokens,
+					Bytes:   bytes,
+				})
+				mu.Unlock()
+			}
+		}()
+	}
+	wg.Wait()
+
+	// Build summary from results completed after measurement start.
+	var ttfbs, totals []float64
+	var completed, errors, totalTokens int64
+	var sumTotalTime float64
+	var sumInterToken float64
+	var interCount int64
+	for _, r := range results {
+		if r.Error != "" {
+			errors++
+			continue
+		}
+		completed++
+		totalTokens += int64(r.Tokens)
+		ttfbs = append(ttfbs, r.TTFBMS)
+		totals = append(totals, r.TotalMS)
+		sumTotalTime += r.TotalMS
+		if r.Tokens > 1 && r.TotalMS > r.TTFBMS {
+			// inter-token avg = (total - ttfb) / (tokens - 1)
+			sumInterToken += (r.TotalMS - r.TTFBMS) / float64(r.Tokens-1)
+			interCount++
+		}
+	}
+	sort.Float64s(ttfbs)
+	sort.Float64s(totals)
+
+	elapsed := *dur - *warmup
+	s := summary{
+		URL:             *url,
+		Concurrency:     *conc,
+		DurationSec:     elapsed.Seconds(),
+		Completed:       completed,
+		Errors:          errors,
+		TotalTokens:     totalTokens,
+		TTFBAvgMS:       avg(ttfbs),
+		TTFBP50MS:       pct(ttfbs, 0.50),
+		TTFBP90MS:       pct(ttfbs, 0.90),
+		TTFBP99MS:       pct(ttfbs, 0.99),
+		TotalAvgMS:      avg(totals),
+		TotalP50MS:      pct(totals, 0.50),
+		TotalP99MS:      pct(totals, 0.99),
+		InterTokenAvgMS: sumInterToken / float64(max(interCount, 1)),
+	}
+	if elapsed.Seconds() > 0 {
+		s.StreamsPerSec = float64(completed) / elapsed.Seconds()
+		s.TokensPerSec = float64(totalTokens) / elapsed.Seconds()
+	}
+	_ = startMeasure
+
+	data, _ := json.MarshalIndent(s, "", "  ")
+	if *out != "" {
+		os.WriteFile(*out, data, 0644)
+		fmt.Printf("wrote %s\n", *out)
+	} else {
+		fmt.Println(string(data))
+	}
+}
