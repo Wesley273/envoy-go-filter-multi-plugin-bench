@@ -1,9 +1,14 @@
 filter.so
 filter.h
 basic-auth/basic-auth.so
+basic-auth/basic-auth.h
+combo/combo.so
+combo/combo.h
 results/*.txt
 results-repeat/*.txt
 results-2c4g/*.txt
 results-2c4g-repeat/*.txt
+results-multi-so/*.txt
+results-multi-so-repeat/*.txt
 __pycache__/
 *.pyc

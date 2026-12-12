@@ -5,7 +5,7 @@
 - `passthrough`：插件体为空（`http.PassThroughFactory`），测的是框架本身的固定成本——cgo 边界穿越、goroutine 调度、跨线程 callback、header/body 处理等。
 - `basic-auth`：读取 `authorization` header、base64 解码、切分用户名密码并比对，每个插件独立执行一次，用来看加上真实逻辑后的变化。
 
-完整分析与原始数据见 [2c4g / 10 插件报告](REPORT-2c4g-10plugins.md) 和 [早期基线报告](REPORT.md)。
+完整分析与原始数据见 [2c4g / 10 插件报告](REPORT-2c4g-10plugins.md)、[多个 .so 场景报告](REPORT-multi-so.md) 和 [早期基线报告](REPORT.md)。
 
 ## 核心结论
 
@@ -106,22 +106,52 @@ python3 scripts/summarize.py       # 汇总 results/
 
 在 Git Bash 下脚本通过 `MSYS_NO_PATHCONV=1` 和 `cygpath` 处理 Docker 挂载路径。
 
+## 实验三：两组插件分在不同 .so（多 library_id）
+
+见 [REPORT-multi-so.md](REPORT-multi-so.md)。用控制变量法对比「两组插件拆到两个 `.so`」和「同样插件合并到一个 `.so`」：
+
+| 场景 | 插件构成 | .so 数量 | QPS | 相对裸 Envoy |
+|---|---|---:|---:|---:|
+| bare | 无 | 0 | 54227 | 100% |
+| merged10 | 5 passthrough + 5 basic-auth | 1 | 21706 | 40.0% |
+| split10 | 同上，分两个 .so | 2 | 20627 | 38.0% |
+| mergedlarge | 10 + 10 | 1 | 14303 | 26.4% |
+| splitlarge | 同上，分两个 .so | 2 | 13627 | 25.1% |
+
+- **拆成两个 `.so` 比合并成一个稳定多耗约 4%~7% 吞吐、0.24~0.35ms 平均延迟**，该成本在 10/20 插件时基本恒定，是「每份 Go runtime」的固定边际开销。
+- 内存：单 `.so` 52MiB vs 双 `.so` 62MiB（多一份 Go runtime 约 +10MiB）。
+- 正确性坑：同一个 `.so` 里混放有/无 `plugin_config` 的插件会 panic（一个 `.so` 只能有一个 parser）；拆成两个 `.so` 反而天然规避。
+- Envoy 1.26.1 能正常加载多个 `library_id`，20 插件高压无崩溃；但属 contrib work-in-progress，生产仍建议单 `.so` 或 HTNN 式单 filter 内部派发。
+
+复现：
+
+```bash
+./scripts/build-combo.sh          # 构建对照组 combo.so
+./scripts/bench-multi-so.sh       # 跑全部场景
+python3 scripts/summarize-multi-so.py
+```
+
 ## 目录结构
 
 ```text
 .
 ├── README.md
-├── REPORT-2c4g-10plugins.md   # 主实验报告
+├── REPORT-2c4g-10plugins.md   # 2c4g / 10 插件 / basic-auth 报告
+├── REPORT-multi-so.md          # 多个 .so 场景报告
 ├── REPORT.md                  # 早期基线报告
 ├── config.go / go.mod / go.sum           # passthrough 插件源码（注册 passthrough1~10）
 ├── basic-auth/                           # basic-auth 插件源码（注册 basic-auth1~10）
+├── combo/                                # 合并两组插件的对照组 .so
 ├── envoy-{0,1,2,3,5,10}.yaml             # passthrough 各插件数的 Envoy 配置
 ├── basic-auth-{1,2,3,5,10}.yaml          # basic-auth 各插件数的 Envoy 配置
+├── multi-so-{merged,split,split-min,merged-large,split-large}.yaml  # 多 .so 配置
 ├── results-2c4g/, results-2c4g-repeat/   # 主实验原始 JSON
+├── results-multi-so/, results-multi-so-repeat/  # 多 .so 实验原始 JSON
 ├── results/, results-repeat/             # 早期基线原始 JSON
 └── scripts/
-    ├── build-plugin.sh / build-basic-auth.sh  # 构建两个 .so
+    ├── build-plugin.sh / build-basic-auth.sh / build-combo.sh  # 构建三个 .so
     ├── bench-2c4g.sh / summarize-2c4g.py      # 主实验压测与汇总
+    ├── bench-multi-so.sh / summarize-multi-so.py  # 多 .so 实验
     ├── bench.sh / summarize.py                # 早期基线压测与汇总
     └── cleanup.sh                             # 清理容器和网络
 ```
