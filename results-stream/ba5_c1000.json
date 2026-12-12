@@ -1,1 +1,18 @@
-ewogICJ1cmwiOiAiaHR0cDovL2Vudm95LXN0cmVhbToxMDAwMC9zdHJlYW0iLAogICJjb25jdXJyZW5jeSI6IDEwMDAsCiAgImR1cmF0aW9uX3NlYyI6IDQwLAogICJjb21wbGV0ZWQiOiAzMDAwLAogICJlcnJvcnMiOiAwLAogICJ0b3RhbF90b2tlbnMiOiAxNDY2MjY4LAogICJzdHJlYW1zX3Blcl9zZWMiOiA3NSwKICAidG9rZW5zX3Blcl9zZWMiOiAzNjY1Ni43LAogICJ0dGZiX2F2Z19tcyI6IDE3MS45NzE5NDc2NjY2NjY4LAogICJ0dGZiX3A1MF9tcyI6IDQwLjMyLAogICJ0dGZiX3A5MF9tcyI6IDQ2MC45MDQsCiAgInR0ZmJfcDk5X21zIjogNDYzLjEwNiwKICAidG90YWxfYXZnX21zIjogMTYxNDMuNjMxNDIwNjY2NjQzLAogICJ0b3RhbF9wNTBfbXMiOiAxNjAxNi4xODQsCiAgInRvdGFsX3A5OV9tcyI6IDE2NDQxLjI5MiwKICAiaW50ZXJfdG9rZW5fYXZnX21zIjogMzIuNzQ1MTk5NDQwMDk3Mwp9
+{
+  "url": "http://envoy-stream:10000/stream",
+  "concurrency": 1000,
+  "duration_sec": 40,
+  "completed": 3000,
+  "errors": 0,
+  "total_tokens": 1466268,
+  "streams_per_sec": 75,
+  "tokens_per_sec": 36656.7,
+  "ttfb_avg_ms": 171.9719476666668,
+  "ttfb_p50_ms": 40.32,
+  "ttfb_p90_ms": 460.904,
+  "ttfb_p99_ms": 463.106,
+  "total_avg_ms": 16143.631420666643,
+  "total_p50_ms": 16016.184,
+  "total_p99_ms": 16441.292,
+  "inter_token_avg_ms": 32.7451994400973
+}
