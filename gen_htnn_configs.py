@@ -1,1 +1,98 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSBFbnZveSAxLjMyIGNvbmZpZ3MgZm9yIHRoZSBIVE5OIGZpbHRlci1tYW5hZ2VyIGJlbmNobWFyay4KCkdyb3VwczoKICBodG5uLWJhcmUueWFtbCAgICAgICAgOiBubyBnb2xhbmcgZmlsdGVyIGF0IGFsbCAoYmFzZWxpbmUpCiAgaHRubi1wdC1OLnlhbWwgICAgICAgIDogTiBpbmRlcGVuZGVudCBuYXRpdmUgZ29sYW5nIGZpbHRlcnMgKHBsdWdpbl9uYW1lICdwdCcpCiAgaHRubi1mbS1OLnlhbWwgICAgICAgIDogT05FIGdvbGFuZyBmaWx0ZXIgJ2ZtJyBkaXNwYXRjaGluZyBOIG5vb3AgcGx1Z2lucwoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpCQVNFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudApTTyA9ICIvZXRjL2Vudm95L2h0bm4tYmVuY2guc28iCgpIRUFERVIgPSAiIiJzdGF0aWNfcmVzb3VyY2VzOgogIGxpc3RlbmVyczoKICAtIG5hbWU6IGxpc3RlbmVyXzAKICAgIGFkZHJlc3M6CiAgICAgIHNvY2tldF9hZGRyZXNzOgogICAgICAgIGFkZHJlc3M6IDAuMC4wLjAKICAgICAgICBwb3J0X3ZhbHVlOiAxMDAwMAogICAgZmlsdGVyX2NoYWluczoKICAgIC0gZmlsdGVyczoKICAgICAgLSBuYW1lOiBlbnZveS5maWx0ZXJzLm5ldHdvcmsuaHR0cF9jb25uZWN0aW9uX21hbmFnZXIKICAgICAgICB0eXBlZF9jb25maWc6CiAgICAgICAgICAiQHR5cGUiOiB0eXBlLmdvb2dsZWFwaXMuY29tL2Vudm95LmV4dGVuc2lvbnMuZmlsdGVycy5uZXR3b3JrLmh0dHBfY29ubmVjdGlvbl9tYW5hZ2VyLnYzLkh0dHBDb25uZWN0aW9uTWFuYWdlcgogICAgICAgICAgc3RhdF9wcmVmaXg6IGluZ3Jlc3NfaHR0cAogICAgICAgICAgaHR0cF9maWx0ZXJzOgoiIiIKClBUX0ZJTFRFUiA9ICIiIiAgICAgICAgICAtIG5hbWU6IGVudm95LmZpbHRlcnMuaHR0cC5nb2xhbmcKICAgICAgICAgICAgdHlwZWRfY29uZmlnOgogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAuZ29sYW5nLnYzYWxwaGEuQ29uZmlnCiAgICAgICAgICAgICAgbGlicmFyeV9pZDogYmVuY2gKICAgICAgICAgICAgICBsaWJyYXJ5X3BhdGg6IHtzb30KICAgICAgICAgICAgICBwbHVnaW5fbmFtZTogcHQKIiIiCgpGTV9GSUxURVJfSEVBRCA9ICIiIiAgICAgICAgICAtIG5hbWU6IGVudm95LmZpbHRlcnMuaHR0cC5nb2xhbmcKICAgICAgICAgICAgdHlwZWRfY29uZmlnOgogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAuZ29sYW5nLnYzYWxwaGEuQ29uZmlnCiAgICAgICAgICAgICAgbGlicmFyeV9pZDogYmVuY2gKICAgICAgICAgICAgICBsaWJyYXJ5X3BhdGg6IHtzb30KICAgICAgICAgICAgICBwbHVnaW5fbmFtZTogZm0KICAgICAgICAgICAgICBwbHVnaW5fY29uZmlnOgogICAgICAgICAgICAgICAgIkB0eXBlIjogdHlwZS5nb29nbGVhcGlzLmNvbS94ZHMudHlwZS52My5UeXBlZFN0cnVjdAogICAgICAgICAgICAgICAgdmFsdWU6CiAgICAgICAgICAgICAgICAgIHBsdWdpbnM6CiIiIgoKRk9PVEVSID0gIiIiICAgICAgICAgIC0gbmFtZTogZW52b3kuZmlsdGVycy5odHRwLnJvdXRlcgogICAgICAgICAgICB0eXBlZF9jb25maWc6CiAgICAgICAgICAgICAgIkB0eXBlIjogdHlwZS5nb29nbGVhcGlzLmNvbS9lbnZveS5leHRlbnNpb25zLmZpbHRlcnMuaHR0cC5yb3V0ZXIudjMuUm91dGVyCiAgICAgICAgICByb3V0ZV9jb25maWc6CiAgICAgICAgICAgIG5hbWU6IGxvY2FsX3JvdXRlCiAgICAgICAgICAgIHZpcnR1YWxfaG9zdHM6CiAgICAgICAgICAgIC0gbmFtZTogbG9jYWxfc2VydmljZQogICAgICAgICAgICAgIGRvbWFpbnM6IFsiKiJdCiAgICAgICAgICAgICAgcm91dGVzOgogICAgICAgICAgICAgIC0gbWF0Y2g6CiAgICAgICAgICAgICAgICAgIHByZWZpeDogIi8iCiAgICAgICAgICAgICAgICByb3V0ZToKICAgICAgICAgICAgICAgICAgY2x1c3RlcjogdXBzdHJlYW0KICBjbHVzdGVyczoKICAtIG5hbWU6IHVwc3RyZWFtCiAgICBjb25uZWN0X3RpbWVvdXQ6IDFzCiAgICB0eXBlOiBTVFJJQ1RfRE5TCiAgICBsb2FkX2Fzc2lnbm1lbnQ6CiAgICAgIGNsdXN0ZXJfbmFtZTogdXBzdHJlYW0KICAgICAgZW5kcG9pbnRzOgogICAgICAtIGxiX2VuZHBvaW50czoKICAgICAgICAtIGVuZHBvaW50OgogICAgICAgICAgICBhZGRyZXNzOgogICAgICAgICAgICAgIHNvY2tldF9hZGRyZXNzOgogICAgICAgICAgICAgICAgYWRkcmVzczogdXBzdHJlYW0KICAgICAgICAgICAgICAgIHBvcnRfdmFsdWU6IDgwCiIiIgoKCmRlZiB3cml0ZShuYW1lLCBib2R5KToKICAgIChCQVNFIC8gbmFtZSkud3JpdGVfdGV4dChIRUFERVIgKyBib2R5ICsgRk9PVEVSLCBlbmNvZGluZz0idXRmLTgiKQogICAgcHJpbnQoIndyb3RlIiwgbmFtZSkKCgpkZWYgcHRfYmxvY2sobik6CiAgICByZXR1cm4gIiIuam9pbihQVF9GSUxURVIuZm9ybWF0KHNvPVNPKSBmb3IgXyBpbiByYW5nZShuKSkKCgpkZWYgZm1fYmxvY2sobik6CiAgICBzID0gRk1fRklMVEVSX0hFQUQuZm9ybWF0KHNvPVNPKQogICAgZm9yIGkgaW4gcmFuZ2UoMSwgbiArIDEpOgogICAgICAgIHMgKz0gZiIgICAgICAgICAgICAgICAgICAtIG5hbWU6IG5vb3B7aX1cbiIKICAgIHJldHVybiBzCgoKd3JpdGUoImh0bm4tYmFyZS55YW1sIiwgIiIpCmZvciBuIGluIFsxLCA1LCAxMF06CiAgICB3cml0ZShmImh0bm4tcHQte259LnlhbWwiLCBwdF9ibG9jayhuKSkKICAgIHdyaXRlKGYiaHRubi1mbS17bn0ueWFtbCIsIGZtX2Jsb2NrKG4pKQo=
+#!/usr/bin/env python3
+"""Generate Envoy 1.32 configs for the HTNN filter-manager benchmark.
+
+Groups:
+  htnn-bare.yaml        : no golang filter at all (baseline)
+  htnn-pt-N.yaml        : N independent native golang filters (plugin_name 'pt')
+  htnn-fm-N.yaml        : ONE golang filter 'fm' dispatching N noop plugins
+"""
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+SO = "/etc/envoy/htnn-bench.so"
+
+HEADER = """static_resources:
+  listeners:
+  - name: listener_0
+    address:
+      socket_address:
+        address: 0.0.0.0
+        port_value: 10000
+    filter_chains:
+    - filters:
+      - name: envoy.filters.network.http_connection_manager
+        typed_config:
+          "@type": type.googleapis.com/envoy.extensions.filters.network.http_connection_manager.v3.HttpConnectionManager
+          stat_prefix: ingress_http
+          http_filters:
+"""
+
+PT_FILTER = """          - name: envoy.filters.http.golang
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.golang.v3alpha.Config
+              library_id: bench
+              library_path: {so}
+              plugin_name: pt
+"""
+
+FM_FILTER_HEAD = """          - name: envoy.filters.http.golang
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.golang.v3alpha.Config
+              library_id: bench
+              library_path: {so}
+              plugin_name: fm
+              plugin_config:
+                "@type": type.googleapis.com/xds.type.v3.TypedStruct
+                value:
+                  plugins:
+"""
+
+FOOTER = """          - name: envoy.filters.http.router
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.router.v3.Router
+          route_config:
+            name: local_route
+            virtual_hosts:
+            - name: local_service
+              domains: ["*"]
+              routes:
+              - match:
+                  prefix: "/"
+                route:
+                  cluster: upstream
+  clusters:
+  - name: upstream
+    connect_timeout: 1s
+    type: STRICT_DNS
+    load_assignment:
+      cluster_name: upstream
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: upstream
+                port_value: 80
+"""
+
+
+def write(name, body):
+    (BASE / name).write_text(HEADER + body + FOOTER, encoding="utf-8")
+    print("wrote", name)
+
+
+def pt_block(n):
+    return "".join(PT_FILTER.format(so=SO) for _ in range(n))
+
+
+def fm_block(n):
+    s = FM_FILTER_HEAD.format(so=SO)
+    for i in range(1, n + 1):
+        s += f"                  - name: noop{i}\n"
+    return s
+
+
+write("htnn-bare.yaml", "")
+for n in [1, 5, 10]:
+    write(f"htnn-pt-{n}.yaml", pt_block(n))
+    write(f"htnn-fm-{n}.yaml", fm_block(n))
