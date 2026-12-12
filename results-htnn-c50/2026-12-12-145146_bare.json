@@ -1,1 +1,318 @@
-ewogICJSdW5UeXBlIjogIkhUVFAiLAogICJMYWJlbHMiOiAiYmFyZSIsCiAgIlN0YXJ0VGltZSI6ICIyMDI2LTEyLTEyVDE0OjUxOjQ2LjQ0MTgyMjk0NVoiLAogICJSZXF1ZXN0ZWRRUFMiOiAibWF4IiwKICAiUmVxdWVzdGVkRHVyYXRpb24iOiAiMTVzIiwKICAiQWN0dWFsUVBTIjogNTA5MDguODc3NDYwMjkwNjA1LAogICJBY3R1YWxEdXJhdGlvbiI6IDE1MDAwODgwNzUyLAogICJOdW1UaHJlYWRzIjogNTAsCiAgIkdvTWF4UHJvY3MiOiAxNCwKICAiTnVtQ1BVIjogMTQsCiAgIldhcm11cENhbGxzIjogNTAsCiAgIlZlcnNpb24iOiAiMS43Ny4wIiwKICAiRHVyYXRpb25IaXN0b2dyYW0iOiB7CiAgICAiQ291bnQiOiA3NjM2NzgsCiAgICAiTWluIjogMC4wMDAxNTIyNjUsCiAgICAiTWF4IjogMC4wNzkzNTcxNjYsCiAgICAiU3VtIjogNzQ5LjgzMzAyODc3NTAwMDYsCiAgICAiQXZnIjogMC4wMDA5ODE4NzA2NjkwMTg4ODA0LAogICAgIlN0ZERldiI6IDAuMDAwNTU2MDY2NTcyNjE5MTczNywKICAgICJEYXRhIjogWwogICAgICB7CiAgICAgICAgIlN0YXJ0IjogMC4wMDAxNTIyNjUsCiAgICAgICAgIkVuZCI6IDAuMDAxLAogICAgICAgICJQZXJjZW50IjogNjMuMTYxODI5OTg1OTM2NDgsCiAgICAgICAgIkNvdW50IjogNDgyMzUzCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAwLjAwMSwKICAgICAgICAiRW5kIjogMC4wMDIsCiAgICAgICAgIlBlcmNlbnQiOiA5OS4xNDg4NTU5MzE0MjY2LAogICAgICAgICJDb3VudCI6IDI3NDgyNQogICAgICB9LAogICAgICB7CiAgICAgICAgIlN0YXJ0IjogMC4wMDIsCiAgICAgICAgIkVuZCI6IDAuMDAzLAogICAgICAgICJQZXJjZW50IjogOTkuNzE5OTA4MTI4ODE4NjksCiAgICAgICAgIkNvdW50IjogNDM2MQogICAgICB9LAogICAgICB7CiAgICAgICAgIlN0YXJ0IjogMC4wMDMsCiAgICAgICAgIkVuZCI6IDAuMDA0LAogICAgICAgICJQZXJjZW50IjogOTkuODE0MzE5NjQ3ODA5NjgsCiAgICAgICAgIkNvdW50IjogNzIxCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAwLjAwNCwKICAgICAgICAiRW5kIjogMC4wMDUsCiAgICAgICAgIlBlcmNlbnQiOiA5OS44NzQ0MjM1MTM1NzUxLAogICAgICAgICJDb3VudCI6IDQ1OQogICAgICB9LAogICAgICB7CiAgICAgICAgIlN0YXJ0IjogMC4wMDUsCiAgICAgICAgIkVuZCI6IDAuMDA2LAogICAgICAgICJQZXJjZW50IjogOTkuOTA2MjQzMjA3MjE1NjEsCiAgICAgICAgIkNvdW50IjogMjQzCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAwLjAwNiwKICAgICAgICAiRW5kIjogMC4wMDcsCiAgICAgICAgIlBlcmNlbnQiOiA5OS45MjUzNjEyMTI0NDgxOCwKICAgICAgICAiQ291bnQiOiAxNDYKICAgICAgfSwKICAgICAgewogICAgICAgICJTdGFydCI6IDAuMDA3LAogICAgICAgICJFbmQiOiAwLjAwOCwKICAgICAgICAiUGVyY2VudCI6IDk5Ljk0OTU4NjA4MjA5MjIsCiAgICAgICAgIkNvdW50IjogMTg1CiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAwLjAwOCwKICAgICAgICAiRW5kIjogMC4wMDkwMDAwMDAwMDAwMDAwMDEsCiAgICAgICAgIlBlcmNlbnQiOiA5OS45NjMyMDQzODcxODkzNiwKICAgICAgICAiQ291bnQiOiAxMDQKICAgICAgfSwKICAgICAgewogICAgICAgICJTdGFydCI6IDAuMDA5MDAwMDAwMDAwMDAwMDAxLAogICAgICAgICJFbmQiOiAwLjAxLAogICAgICAgICJQZXJjZW50IjogOTkuOTc3MjE1NTI4MDEwNDksCiAgICAgICAgIkNvdW50IjogMTA3CiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAwLjAxLAogICAgICAgICJFbmQiOiAwLjAxMSwKICAgICAgICAiUGVyY2VudCI6IDk5Ljk5Mzk3NjUxODg5OTMzLAogICAgICAgICJDb3VudCI6IDEyOAogICAgICB9LAogICAgICB7CiAgICAgICAgIlN0YXJ0IjogMC4wMTEsCiAgICAgICAgIkVuZCI6IDAuMDEyLAogICAgICAgICJQZXJjZW50IjogOTkuOTk0NzYyMTkwMzQ3MjUsCiAgICAgICAgIkNvdW50IjogNgogICAgICB9LAogICAgICB7CiAgICAgICAgIlN0YXJ0IjogMC4wMTIsCiAgICAgICAgIkVuZCI6IDAuMDE0LAogICAgICAgICJQZXJjZW50IjogOTkuOTk2OTg4MjU5NDQ5NjcsCiAgICAgICAgIkNvdW50IjogMTcKICAgICAgfSwKICAgICAgewogICAgICAgICJTdGFydCI6IDAuMDE0LAogICAgICAgICJFbmQiOiAwLjAxNiwKICAgICAgICAiUGVyY2VudCI6IDk5Ljk5NzExOTIwNDY5MDk5LAogICAgICAgICJDb3VudCI6IDEKICAgICAgfSwKICAgICAgewogICAgICAgICJTdGFydCI6IDAuMDcsCiAgICAgICAgIkVuZCI6IDAuMDc5MzU3MTY2LAogICAgICAgICJQZXJjZW50IjogMTAwLAogICAgICAgICJDb3VudCI6IDIyCiAgICAgIH0KICAgIF0sCiAgICAiUGVyY2VudGlsZXMiOiBbCiAgICAgIHsKICAgICAgICAiUGVyY2VudGlsZSI6IDUwLAogICAgICAgICJWYWx1ZSI6IDAuMDAwODIzMzQ2MzYxNTk4OTk4MwogICAgICB9LAogICAgICB7CiAgICAgICAgIlBlcmNlbnRpbGUiOiA3NSwKICAgICAgICAiVmFsdWUiOiAwLjAwMTMyODk1NjYwODc1MTAyMzYKICAgICAgfSwKICAgICAgewogICAgICAgICJQZXJjZW50aWxlIjogOTAsCiAgICAgICAgIlZhbHVlIjogMC4wMDE3NDU3NzM0OTIyMjIzMjM0CiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiUGVyY2VudGlsZSI6IDk5LAogICAgICAgICJWYWx1ZSI6IDAuMDAxOTk1ODYzNjIyMzA1MTAzMwogICAgICB9LAogICAgICB7CiAgICAgICAgIlBlcmNlbnRpbGUiOiA5OS45LAogICAgICAgICJWYWx1ZSI6IDAuMDA1ODAzNzk0MjM4NjgzMjA4CiAgICAgIH0KICAgIF0KICB9LAogICJFcnJvcnNEdXJhdGlvbkhpc3RvZ3JhbSI6IHsKICAgICJDb3VudCI6IDAsCiAgICAiTWluIjogMCwKICAgICJNYXgiOiAwLAogICAgIlN1bSI6IDAsCiAgICAiQXZnIjogMCwKICAgICJTdGREZXYiOiAwLAogICAgIkRhdGEiOiBudWxsCiAgfSwKICAiRXhhY3RseSI6IDAsCiAgIkppdHRlciI6IGZhbHNlLAogICJVbmlmb3JtIjogZmFsc2UsCiAgIk5vQ2F0Y2hVcCI6IGZhbHNlLAogICJSdW5JRCI6IDAsCiAgIkFjY2Vzc0xvZ2dlckluZm8iOiAiIiwKICAiSUQiOiAiMjAyNi0xMi0xMi0xNDUxNDZfYmFyZSIsCiAgIlJldENvZGVzIjogewogICAgIjIwMCI6IDc2MzY3OAogIH0sCiAgIklQQ291bnRNYXAiOiB7CiAgICAiMTcyLjE4LjAuMzoxMDAwMCI6IDUwCiAgfSwKICAiSW5zZWN1cmUiOiBmYWxzZSwKICAiTVRMUyI6IGZhbHNlLAogICJDQUNlcnQiOiAiIiwKICAiQ2VydCI6ICIiLAogICJLZXkiOiAiIiwKICAiVW5peERvbWFpblNvY2tldCI6ICIiLAogICJVUkwiOiAiaHR0cDovL2Vudm95MTMyOjEwMDAwLyIsCiAgIk51bUNvbm5lY3Rpb25zIjogMSwKICAiQ29tcHJlc3Npb24iOiBmYWxzZSwKICAiRGlzYWJsZUZhc3RDbGllbnQiOiBmYWxzZSwKICAiSFRUUDEwIjogZmFsc2UsCiAgIkgyIjogZmFsc2UsCiAgIkRpc2FibGVLZWVwQWxpdmUiOiBmYWxzZSwKICAiQWxsb3dIYWxmQ2xvc2UiOiBmYWxzZSwKICAiRm9sbG93UmVkaXJlY3RzIjogZmFsc2UsCiAgIlJlc29sdmUiOiAiIiwKICAiSFRUUFJlcVRpbWVPdXQiOiAzMDAwMDAwMDAwLAogICJVc2VyQ3JlZGVudGlhbHMiOiAiIiwKICAiQ29udGVudFR5cGUiOiAiIiwKICAiUGF5bG9hZCI6ICIiLAogICJNZXRob2RPdmVycmlkZSI6ICIiLAogICJMb2dFcnJvcnMiOiB0cnVlLAogICJTZXF1ZW50aWFsV2FybXVwIjogZmFsc2UsCiAgIkNvbm5SZXVzZVJhbmdlIjogWwogICAgMCwKICAgIDAKICBdLAogICJOb1Jlc29sdmVFYWNoQ29ubiI6IGZhbHNlLAogICJPZmZzZXQiOiAwLAogICJSZXNvbHV0aW9uIjogMC4wMDEsCiAgIlNpemVzIjogewogICAgIkNvdW50IjogNzYzNjc4LAogICAgIk1pbiI6IDExMzcsCiAgICAiTWF4IjogMTEzOCwKICAgICJTdW0iOiA4NjgzMDE5NTYsCiAgICAiQXZnIjogMTEzNy4wMDAwOTE2NjE2Njg5LAogICAgIlN0ZERldiI6IDAuMDA5NTczNTc1OTc2MDY1MzE4LAogICAgIkRhdGEiOiBbCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAxMTM3LAogICAgICAgICJFbmQiOiAxMTM4LAogICAgICAgICJQZXJjZW50IjogMTAwLAogICAgICAgICJDb3VudCI6IDc2MzY3OAogICAgICB9CiAgICBdCiAgfSwKICAiSGVhZGVyU2l6ZXMiOiB7CiAgICAiQ291bnQiOiA3NjM2NzgsCiAgICAiTWluIjogMjQxLAogICAgIk1heCI6IDI0MiwKICAgICJTdW0iOiAxODQwNDY0NjgsCiAgICAiQXZnIjogMjQxLjAwMDA5MTY2MTY2ODkzLAogICAgIlN0ZERldiI6IDAuMDA5NTczNTcxMjgwMTcxOTU1LAogICAgIkRhdGEiOiBbCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAyNDEsCiAgICAgICAgIkVuZCI6IDI0MiwKICAgICAgICAiUGVyY2VudCI6IDEwMCwKICAgICAgICAiQ291bnQiOiA3NjM2NzgKICAgICAgfQogICAgXQogIH0sCiAgIlNvY2tldHMiOiBbCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMSwKICAgIDEsCiAgICAxLAogICAgMQogIF0sCiAgIlNvY2tldENvdW50IjogNTAsCiAgIkNvbm5lY3Rpb25TdGF0cyI6IHsKICAgICJDb3VudCI6IDUwLAogICAgIk1pbiI6IDAuMDAwMDIzNzY2LAogICAgIk1heCI6IDAuMDAxMjc5NzUzLAogICAgIlN1bSI6IDAuMDE5NTQxNzI0MDAwMDAwMDAzLAogICAgIkF2ZyI6IDAuMDAwMzkwODM0NDgwMDAwMDAwMSwKICAgICJTdGREZXYiOiAwLjAwMDI4ODM2NDk3MTE5NTM0MDQ1LAogICAgIkRhdGEiOiBbCiAgICAgIHsKICAgICAgICAiU3RhcnQiOiAwLjAwMDAyMzc2NiwKICAgICAgICAiRW5kIjogMC4wMDEsCiAgICAgICAgIlBlcmNlbnQiOiA5MiwKICAgICAgICAiQ291bnQiOiA0NgogICAgICB9LAogICAgICB7CiAgICAgICAgIlN0YXJ0IjogMC4wMDEsCiAgICAgICAgIkVuZCI6IDAuMDAxMjc5NzUzLAogICAgICAgICJQZXJjZW50IjogMTAwLAogICAgICAgICJDb3VudCI6IDQKICAgICAgfQogICAgXSwKICAgICJQZXJjZW50aWxlcyI6IFsKICAgICAgewogICAgICAgICJQZXJjZW50aWxlIjogNTAsCiAgICAgICAgIlZhbHVlIjogMC4wMDA1NDQ0MjQxMzMzMzMzMzM0CiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiUGVyY2VudGlsZSI6IDc1LAogICAgICAgICJWYWx1ZSI6IDAuMDAwODE1NjAwMjQ0NDQ0NDQ0NQogICAgICB9LAogICAgICB7CiAgICAgICAgIlBlcmNlbnRpbGUiOiA5MCwKICAgICAgICAiVmFsdWUiOiAwLjAwMDk3ODMwNTkxMTExMTExMQogICAgICB9LAogICAgICB7CiAgICAgICAgIlBlcmNlbnRpbGUiOiA5OSwKICAgICAgICAiVmFsdWUiOiAwLjAwMTI0NDc4Mzg3NTAwMDAwMDEKICAgICAgfSwKICAgICAgewogICAgICAgICJQZXJjZW50aWxlIjogOTkuOSwKICAgICAgICAiVmFsdWUiOiAwLjAwMTI3NjI1NjA4NzUwMDAwMDIKICAgICAgfQogICAgXQogIH0sCiAgIkFib3J0T24iOiAwCn0K
+{
+  "RunType": "HTTP",
+  "Labels": "bare",
+  "StartTime": "2026-12-12T14:51:46.441822945Z",
+  "RequestedQPS": "max",
+  "RequestedDuration": "15s",
+  "ActualQPS": 50908.877460290605,
+  "ActualDuration": 15000880752,
+  "NumThreads": 50,
+  "GoMaxProcs": 14,
+  "NumCPU": 14,
+  "WarmupCalls": 50,
+  "Version": "1.77.0",
+  "DurationHistogram": {
+    "Count": 763678,
+    "Min": 0.000152265,
+    "Max": 0.079357166,
+    "Sum": 749.8330287750006,
+    "Avg": 0.0009818706690188804,
+    "StdDev": 0.0005560665726191737,
+    "Data": [
+      {
+        "Start": 0.000152265,
+        "End": 0.001,
+        "Percent": 63.16182998593648,
+        "Count": 482353
+      },
+      {
+        "Start": 0.001,
+        "End": 0.002,
+        "Percent": 99.1488559314266,
+        "Count": 274825
+      },
+      {
+        "Start": 0.002,
+        "End": 0.003,
+        "Percent": 99.71990812881869,
+        "Count": 4361
+      },
+      {
+        "Start": 0.003,
+        "End": 0.004,
+        "Percent": 99.81431964780968,
+        "Count": 721
+      },
+      {
+        "Start": 0.004,
+        "End": 0.005,
+        "Percent": 99.8744235135751,
+        "Count": 459
+      },
+      {
+        "Start": 0.005,
+        "End": 0.006,
+        "Percent": 99.90624320721561,
+        "Count": 243
+      },
+      {
+        "Start": 0.006,
+        "End": 0.007,
+        "Percent": 99.92536121244818,
+        "Count": 146
+      },
+      {
+        "Start": 0.007,
+        "End": 0.008,
+        "Percent": 99.9495860820922,
+        "Count": 185
+      },
+      {
+        "Start": 0.008,
+        "End": 0.009000000000000001,
+        "Percent": 99.96320438718936,
+        "Count": 104
+      },
+      {
+        "Start": 0.009000000000000001,
+        "End": 0.01,
+        "Percent": 99.97721552801049,
+        "Count": 107
+      },
+      {
+        "Start": 0.01,
+        "End": 0.011,
+        "Percent": 99.99397651889933,
+        "Count": 128
+      },
+      {
+        "Start": 0.011,
+        "End": 0.012,
+        "Percent": 99.99476219034725,
+        "Count": 6
+      },
+      {
+        "Start": 0.012,
+        "End": 0.014,
+        "Percent": 99.99698825944967,
+        "Count": 17
+      },
+      {
+        "Start": 0.014,
+        "End": 0.016,
+        "Percent": 99.99711920469099,
+        "Count": 1
+      },
+      {
+        "Start": 0.07,
+        "End": 0.079357166,
+        "Percent": 100,
+        "Count": 22
+      }
+    ],
+    "Percentiles": [
+      {
+        "Percentile": 50,
+        "Value": 0.0008233463615989983
+      },
+      {
+        "Percentile": 75,
+        "Value": 0.0013289566087510236
+      },
+      {
+        "Percentile": 90,
+        "Value": 0.0017457734922223234
+      },
+      {
+        "Percentile": 99,
+        "Value": 0.0019958636223051033
+      },
+      {
+        "Percentile": 99.9,
+        "Value": 0.005803794238683208
+      }
+    ]
+  },
+  "ErrorsDurationHistogram": {
+    "Count": 0,
+    "Min": 0,
+    "Max": 0,
+    "Sum": 0,
+    "Avg": 0,
+    "StdDev": 0,
+    "Data": null
+  },
+  "Exactly": 0,
+  "Jitter": false,
+  "Uniform": false,
+  "NoCatchUp": false,
+  "RunID": 0,
+  "AccessLoggerInfo": "",
+  "ID": "2026-12-12-145146_bare",
+  "RetCodes": {
+    "200": 763678
+  },
+  "IPCountMap": {
+    "172.18.0.3:10000": 50
+  },
+  "Insecure": false,
+  "MTLS": false,
+  "CACert": "",
+  "Cert": "",
+  "Key": "",
+  "UnixDomainSocket": "",
+  "URL": "http://envoy132:10000/",
+  "NumConnections": 1,
+  "Compression": false,
+  "DisableFastClient": false,
+  "HTTP10": false,
+  "H2": false,
+  "DisableKeepAlive": false,
+  "AllowHalfClose": false,
+  "FollowRedirects": false,
+  "Resolve": "",
+  "HTTPReqTimeOut": 3000000000,
+  "UserCredentials": "",
+  "ContentType": "",
+  "Payload": "",
+  "MethodOverride": "",
+  "LogErrors": true,
+  "SequentialWarmup": false,
+  "ConnReuseRange": [
+    0,
+    0
+  ],
+  "NoResolveEachConn": false,
+  "Offset": 0,
+  "Resolution": 0.001,
+  "Sizes": {
+    "Count": 763678,
+    "Min": 1137,
+    "Max": 1138,
+    "Sum": 868301956,
+    "Avg": 1137.0000916616689,
+    "StdDev": 0.009573575976065318,
+    "Data": [
+      {
+        "Start": 1137,
+        "End": 1138,
+        "Percent": 100,
+        "Count": 763678
+      }
+    ]
+  },
+  "HeaderSizes": {
+    "Count": 763678,
+    "Min": 241,
+    "Max": 242,
+    "Sum": 184046468,
+    "Avg": 241.00009166166893,
+    "StdDev": 0.009573571280171955,
+    "Data": [
+      {
+        "Start": 241,
+        "End": 242,
+        "Percent": 100,
+        "Count": 763678
+      }
+    ]
+  },
+  "Sockets": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "SocketCount": 50,
+  "ConnectionStats": {
+    "Count": 50,
+    "Min": 0.000023766,
+    "Max": 0.001279753,
+    "Sum": 0.019541724000000003,
+    "Avg": 0.0003908344800000001,
+    "StdDev": 0.00028836497119534045,
+    "Data": [
+      {
+        "Start": 0.000023766,
+        "End": 0.001,
+        "Percent": 92,
+        "Count": 46
+      },
+      {
+        "Start": 0.001,
+        "End": 0.001279753,
+        "Percent": 100,
+        "Count": 4
+      }
+    ],
+    "Percentiles": [
+      {
+        "Percentile": 50,
+        "Value": 0.0005444241333333334
+      },
+      {
+        "Percentile": 75,
+        "Value": 0.0008156002444444445
+      },
+      {
+        "Percentile": 90,
+        "Value": 0.000978305911111111
+      },
+      {
+        "Percentile": 99,
+        "Value": 0.0012447838750000001
+      },
+      {
+        "Percentile": 99.9,
+        "Value": 0.0012762560875000002
+      }
+    ]
+  },
+  "AbortOn": 0
+}
