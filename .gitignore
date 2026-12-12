@@ -1,0 +1,4 @@
+filter.so
+filter.h
+results/*.txt
+results-repeat/*.txt
