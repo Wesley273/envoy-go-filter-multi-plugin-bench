@@ -1,1 +1,55 @@
-c3RhdGljX3Jlc291cmNlczoNCiAgbGlzdGVuZXJzOg0KICAtIG5hbWU6IGxpc3RlbmVyXzANCiAgICBhZGRyZXNzOg0KICAgICAgc29ja2V0X2FkZHJlc3M6DQogICAgICAgIGFkZHJlc3M6IDAuMC4wLjANCiAgICAgICAgcG9ydF92YWx1ZTogMTAwMDANCiAgICBmaWx0ZXJfY2hhaW5zOg0KICAgIC0gZmlsdGVyczoNCiAgICAgIC0gbmFtZTogZW52b3kuZmlsdGVycy5uZXR3b3JrLmh0dHBfY29ubmVjdGlvbl9tYW5hZ2VyDQogICAgICAgIHR5cGVkX2NvbmZpZzoNCiAgICAgICAgICAiQHR5cGUiOiB0eXBlLmdvb2dsZWFwaXMuY29tL2Vudm95LmV4dGVuc2lvbnMuZmlsdGVycy5uZXR3b3JrLmh0dHBfY29ubmVjdGlvbl9tYW5hZ2VyLnYzLkh0dHBDb25uZWN0aW9uTWFuYWdlcg0KICAgICAgICAgIHN0YXRfcHJlZml4OiBpbmdyZXNzX2h0dHANCiAgICAgICAgICBodHRwX2ZpbHRlcnM6DQogICAgICAgICAgLSBuYW1lOiBlbnZveS5maWx0ZXJzLmh0dHAuZ29sYW5nDQogICAgICAgICAgICB0eXBlZF9jb25maWc6DQogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAuZ29sYW5nLnYzYWxwaGEuQ29uZmlnDQogICAgICAgICAgICAgIGxpYnJhcnlfaWQ6IGJlbmNoDQogICAgICAgICAgICAgIGxpYnJhcnlfcGF0aDogL2V0Yy9lbnZveS9odG5uLWJlbmNoLnNvDQogICAgICAgICAgICAgIHBsdWdpbl9uYW1lOiBmbQ0KICAgICAgICAgICAgICBwbHVnaW5fY29uZmlnOg0KICAgICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20veGRzLnR5cGUudjMuVHlwZWRTdHJ1Y3QNCiAgICAgICAgICAgICAgICB2YWx1ZToNCiAgICAgICAgICAgICAgICAgIHBsdWdpbnM6DQogICAgICAgICAgICAgICAgICAtIG5hbWU6IG5vb3AxDQogICAgICAgICAgICAgICAgICAtIG5hbWU6IG5vb3AyDQogICAgICAgICAgICAgICAgICAtIG5hbWU6IG5vb3AzDQogICAgICAgICAgICAgICAgICAtIG5hbWU6IG5vb3A0DQogICAgICAgICAgICAgICAgICAtIG5hbWU6IG5vb3A1DQogICAgICAgICAgLSBuYW1lOiBlbnZveS5maWx0ZXJzLmh0dHAucm91dGVyDQogICAgICAgICAgICB0eXBlZF9jb25maWc6DQogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAucm91dGVyLnYzLlJvdXRlcg0KICAgICAgICAgIHJvdXRlX2NvbmZpZzoNCiAgICAgICAgICAgIG5hbWU6IGxvY2FsX3JvdXRlDQogICAgICAgICAgICB2aXJ0dWFsX2hvc3RzOg0KICAgICAgICAgICAgLSBuYW1lOiBsb2NhbF9zZXJ2aWNlDQogICAgICAgICAgICAgIGRvbWFpbnM6IFsiKiJdDQogICAgICAgICAgICAgIHJvdXRlczoNCiAgICAgICAgICAgICAgLSBtYXRjaDoNCiAgICAgICAgICAgICAgICAgIHByZWZpeDogIi8iDQogICAgICAgICAgICAgICAgcm91dGU6DQogICAgICAgICAgICAgICAgICBjbHVzdGVyOiB1cHN0cmVhbQ0KICBjbHVzdGVyczoNCiAgLSBuYW1lOiB1cHN0cmVhbQ0KICAgIGNvbm5lY3RfdGltZW91dDogMXMNCiAgICB0eXBlOiBTVFJJQ1RfRE5TDQogICAgbG9hZF9hc3NpZ25tZW50Og0KICAgICAgY2x1c3Rlcl9uYW1lOiB1cHN0cmVhbQ0KICAgICAgZW5kcG9pbnRzOg0KICAgICAgLSBsYl9lbmRwb2ludHM6DQogICAgICAgIC0gZW5kcG9pbnQ6DQogICAgICAgICAgICBhZGRyZXNzOg0KICAgICAgICAgICAgICBzb2NrZXRfYWRkcmVzczoNCiAgICAgICAgICAgICAgICBhZGRyZXNzOiB1cHN0cmVhbQ0KICAgICAgICAgICAgICAgIHBvcnRfdmFsdWU6IDgwDQo=
+static_resources:
+  listeners:
+  - name: listener_0
+    address:
+      socket_address:
+        address: 0.0.0.0
+        port_value: 10000
+    filter_chains:
+    - filters:
+      - name: envoy.filters.network.http_connection_manager
+        typed_config:
+          "@type": type.googleapis.com/envoy.extensions.filters.network.http_connection_manager.v3.HttpConnectionManager
+          stat_prefix: ingress_http
+          http_filters:
+          - name: envoy.filters.http.golang
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.golang.v3alpha.Config
+              library_id: bench
+              library_path: /etc/envoy/htnn-bench.so
+              plugin_name: fm
+              plugin_config:
+                "@type": type.googleapis.com/xds.type.v3.TypedStruct
+                value:
+                  plugins:
+                  - name: noop1
+                  - name: noop2
+                  - name: noop3
+                  - name: noop4
+                  - name: noop5
+          - name: envoy.filters.http.router
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.router.v3.Router
+          route_config:
+            name: local_route
+            virtual_hosts:
+            - name: local_service
+              domains: ["*"]
+              routes:
+              - match:
+                  prefix: "/"
+                route:
+                  cluster: upstream
+  clusters:
+  - name: upstream
+    connect_timeout: 1s
+    type: STRICT_DNS
+    load_assignment:
+      cluster_name: upstream
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: upstream
+                port_value: 80
