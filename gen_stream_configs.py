@@ -1,1 +1,125 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSBFbnZveSBjb25maWdzIGZvciB0aGUgU1RSRUFNSU5HIGJlbmNobWFyay4KClVwc3RyZWFtID0gc3RyZWFtLXVwOjgwODAgKGVtaXRzIG9uZSB0b2tlbiAvIDMwbXMsIDEwMDAgdG9rZW5zKS4KQWxsIGNvbmZpZ3Mgcm91dGUgcHJlZml4ICIvIiBzbyAvc3RyZWFtIHdvcmtzLgoKR3JvdXBzIChFbnZveSAxLjI2LjEsIGV4aXN0aW5nIC5zbyBmaWxlcyk6CiAgc3RyZWFtLWJhcmUueWFtbCAgICAgICAgICA6IG5vIGdvbGFuZyBmaWx0ZXIKICBzdHJlYW0tcHQtTi55YW1sICAgICAgICAgIDogTiBpbmRlcGVuZGVudCBwYXNzdGhyb3VnaCBmaWx0ZXJzIChmaWx0ZXIuc28sIDEgc28pCiAgc3RyZWFtLWJhLU4ueWFtbCAgICAgICAgICA6IE4gaW5kZXBlbmRlbnQgYmFzaWMtYXV0aCBmaWx0ZXJzIChiYXNpYy1hdXRoLnNvKQogIHN0cmVhbS1zcGxpdC1OLnlhbWwgICAgICAgOiBOIHBhc3N0aHJvdWdoICsgTiBiYXNpYy1hdXRoIGFjcm9zcyAyIC5zbwogIHN0cmVhbS1tZXJnZWQtTi55YW1sICAgICAgOiBOIHBhc3N0aHJvdWdoICsgTiBiYXNpYy1hdXRoIGluIGNvbWJvLnNvICgxIHNvKQoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpCQVNFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudAoKSEVBREVSID0gIiIic3RhdGljX3Jlc291cmNlczoKICBsaXN0ZW5lcnM6CiAgLSBuYW1lOiBsaXN0ZW5lcl8wCiAgICBhZGRyZXNzOgogICAgICBzb2NrZXRfYWRkcmVzczoKICAgICAgICBhZGRyZXNzOiAwLjAuMC4wCiAgICAgICAgcG9ydF92YWx1ZTogMTAwMDAKICAgIGZpbHRlcl9jaGFpbnM6CiAgICAtIGZpbHRlcnM6CiAgICAgIC0gbmFtZTogZW52b3kuZmlsdGVycy5uZXR3b3JrLmh0dHBfY29ubmVjdGlvbl9tYW5hZ2VyCiAgICAgICAgdHlwZWRfY29uZmlnOgogICAgICAgICAgIkB0eXBlIjogdHlwZS5nb29nbGVhcGlzLmNvbS9lbnZveS5leHRlbnNpb25zLmZpbHRlcnMubmV0d29yay5odHRwX2Nvbm5lY3Rpb25fbWFuYWdlci52My5IdHRwQ29ubmVjdGlvbk1hbmFnZXIKICAgICAgICAgIHN0YXRfcHJlZml4OiBpbmdyZXNzX2h0dHAKICAgICAgICAgIGh0dHBfZmlsdGVyczoKIiIiCgpGT09URVIgPSAiIiIgICAgICAgICAgLSBuYW1lOiBlbnZveS5maWx0ZXJzLmh0dHAucm91dGVyCiAgICAgICAgICAgIHR5cGVkX2NvbmZpZzoKICAgICAgICAgICAgICAiQHR5cGUiOiB0eXBlLmdvb2dsZWFwaXMuY29tL2Vudm95LmV4dGVuc2lvbnMuZmlsdGVycy5odHRwLnJvdXRlci52My5Sb3V0ZXIKICAgICAgICAgIHJvdXRlX2NvbmZpZzoKICAgICAgICAgICAgbmFtZTogbG9jYWxfcm91dGUKICAgICAgICAgICAgdmlydHVhbF9ob3N0czoKICAgICAgICAgICAgLSBuYW1lOiBsb2NhbF9zZXJ2aWNlCiAgICAgICAgICAgICAgZG9tYWluczogWyIqIl0KICAgICAgICAgICAgICByb3V0ZXM6CiAgICAgICAgICAgICAgLSBtYXRjaDoKICAgICAgICAgICAgICAgICAgcHJlZml4OiAiLyIKICAgICAgICAgICAgICAgIHJvdXRlOgogICAgICAgICAgICAgICAgICBjbHVzdGVyOiB1cHN0cmVhbQogIGNsdXN0ZXJzOgogIC0gbmFtZTogdXBzdHJlYW0KICAgIGNvbm5lY3RfdGltZW91dDogMXMKICAgIHR5cGU6IFNUUklDVF9ETlMKICAgIGxvYWRfYXNzaWdubWVudDoKICAgICAgY2x1c3Rlcl9uYW1lOiB1cHN0cmVhbQogICAgICBlbmRwb2ludHM6CiAgICAgIC0gbGJfZW5kcG9pbnRzOgogICAgICAgIC0gZW5kcG9pbnQ6CiAgICAgICAgICAgIGFkZHJlc3M6CiAgICAgICAgICAgICAgc29ja2V0X2FkZHJlc3M6CiAgICAgICAgICAgICAgICBhZGRyZXNzOiBzdHJlYW0tdXAKICAgICAgICAgICAgICAgIHBvcnRfdmFsdWU6IDgwODAKIiIiCgpQVCA9ICIiIiAgICAgICAgICAtIG5hbWU6IGVudm95LmZpbHRlcnMuaHR0cC5nb2xhbmcKICAgICAgICAgICAgdHlwZWRfY29uZmlnOgogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAuZ29sYW5nLnYzYWxwaGEuQ29uZmlnCiAgICAgICAgICAgICAgbGlicmFyeV9pZDogbXVsdGkKICAgICAgICAgICAgICBsaWJyYXJ5X3BhdGg6IC9ldGMvZW52b3kvZmlsdGVyLnNvCiAgICAgICAgICAgICAgcGx1Z2luX25hbWU6IHBhc3N0aHJvdWdoe2l9CiIiIgpCQSA9ICIiIiAgICAgICAgICAtIG5hbWU6IGVudm95LmZpbHRlcnMuaHR0cC5nb2xhbmcKICAgICAgICAgICAgdHlwZWRfY29uZmlnOgogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAuZ29sYW5nLnYzYWxwaGEuQ29uZmlnCiAgICAgICAgICAgICAgbGlicmFyeV9pZDogYmFzaWMKICAgICAgICAgICAgICBsaWJyYXJ5X3BhdGg6IC9ldGMvZW52b3kvYmFzaWMtYXV0aC9iYXNpYy1hdXRoLnNvCiAgICAgICAgICAgICAgcGx1Z2luX25hbWU6IGJhc2ljLWF1dGh7aX0KICAgICAgICAgICAgICBwbHVnaW5fY29uZmlnOgogICAgICAgICAgICAgICAgIkB0eXBlIjogdHlwZS5nb29nbGVhcGlzLmNvbS94ZHMudHlwZS52My5UeXBlZFN0cnVjdAogICAgICAgICAgICAgICAgdmFsdWU6CiAgICAgICAgICAgICAgICAgIHVzZXJuYW1lOiAiZm9vbmFtZSIKICAgICAgICAgICAgICAgICAgcGFzc3dvcmQ6ICJ2YWxpZHBhc3N3b3JkIgoiIiIKUFRfQyA9ICIiIiAgICAgICAgICAtIG5hbWU6IGVudm95LmZpbHRlcnMuaHR0cC5nb2xhbmcKICAgICAgICAgICAgdHlwZWRfY29uZmlnOgogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAuZ29sYW5nLnYzYWxwaGEuQ29uZmlnCiAgICAgICAgICAgICAgbGlicmFyeV9pZDogY29tYm8KICAgICAgICAgICAgICBsaWJyYXJ5X3BhdGg6IC9ldGMvZW52b3kvY29tYm8vY29tYm8uc28KICAgICAgICAgICAgICBwbHVnaW5fbmFtZTogcGFzc3Rocm91Z2h7aX0KICAgICAgICAgICAgICBwbHVnaW5fY29uZmlnOgogICAgICAgICAgICAgICAgIkB0eXBlIjogdHlwZS5nb29nbGVhcGlzLmNvbS94ZHMudHlwZS52My5UeXBlZFN0cnVjdAogICAgICAgICAgICAgICAgdmFsdWU6CiAgICAgICAgICAgICAgICAgIHVzZXJuYW1lOiAiZm9vbmFtZSIKICAgICAgICAgICAgICAgICAgcGFzc3dvcmQ6ICJ2YWxpZHBhc3N3b3JkIgoiIiIKQkFfQyA9ICIiIiAgICAgICAgICAtIG5hbWU6IGVudm95LmZpbHRlcnMuaHR0cC5nb2xhbmcKICAgICAgICAgICAgdHlwZWRfY29uZmlnOgogICAgICAgICAgICAgICJAdHlwZSI6IHR5cGUuZ29vZ2xlYXBpcy5jb20vZW52b3kuZXh0ZW5zaW9ucy5maWx0ZXJzLmh0dHAuZ29sYW5nLnYzYWxwaGEuQ29uZmlnCiAgICAgICAgICAgICAgbGlicmFyeV9pZDogY29tYm8KICAgICAgICAgICAgICBsaWJyYXJ5X3BhdGg6IC9ldGMvZW52b3kvY29tYm8vY29tYm8uc28KICAgICAgICAgICAgICBwbHVnaW5fbmFtZTogYmFzaWMtYXV0aHtpfQogICAgICAgICAgICAgIHBsdWdpbl9jb25maWc6CiAgICAgICAgICAgICAgICAiQHR5cGUiOiB0eXBlLmdvb2dsZWFwaXMuY29tL3hkcy50eXBlLnYzLlR5cGVkU3RydWN0CiAgICAgICAgICAgICAgICB2YWx1ZToKICAgICAgICAgICAgICAgICAgdXNlcm5hbWU6ICJmb29uYW1lIgogICAgICAgICAgICAgICAgICBwYXNzd29yZDogInZhbGlkcGFzc3dvcmQiCiIiIgoKCmRlZiB3cml0ZShuYW1lLCBib2R5KToKICAgIChCQVNFIC8gbmFtZSkud3JpdGVfdGV4dChIRUFERVIgKyBib2R5ICsgRk9PVEVSLCBlbmNvZGluZz0idXRmLTgiKQogICAgcHJpbnQoIndyb3RlIiwgbmFtZSkKCgp3cml0ZSgic3RyZWFtLWJhcmUueWFtbCIsICIiKQpmb3IgbiBpbiBbMSwgNSwgMTBdOgogICAgd3JpdGUoZiJzdHJlYW0tcHQte259LnlhbWwiLCAiIi5qb2luKFBULmZvcm1hdChpPWkpIGZvciBpIGluIHJhbmdlKDEsIG4gKyAxKSkpCmZvciBuIGluIFsxLCA1LCAxMF06CiAgICB3cml0ZShmInN0cmVhbS1iYS17bn0ueWFtbCIsICIiLmpvaW4oQkEuZm9ybWF0KGk9aSkgZm9yIGkgaW4gcmFuZ2UoMSwgbiArIDEpKSkKZm9yIG4gaW4gWzEsIDVdOgogICAgIyBzcGxpdDogbiBwdCAoMSBzbykgKyBuIGJhICgxIHNvKQogICAgYm9keSA9ICIiLmpvaW4oUFQuZm9ybWF0KGk9aSkgZm9yIGkgaW4gcmFuZ2UoMSwgbiArIDEpKQogICAgYm9keSArPSAiIi5qb2luKEJBLmZvcm1hdChpPWkpIGZvciBpIGluIHJhbmdlKDEsIG4gKyAxKSkKICAgIHdyaXRlKGYic3RyZWFtLXNwbGl0LXtufS55YW1sIiwgYm9keSkKICAgICMgbWVyZ2VkOiBuIHB0ICsgbiBiYSBpbiBzaW5nbGUgY29tYm8uc28KICAgIGJvZHkgPSAiIi5qb2luKFBUX0MuZm9ybWF0KGk9aSkgZm9yIGkgaW4gcmFuZ2UoMSwgbiArIDEpKQogICAgYm9keSArPSAiIi5qb2luKEJBX0MuZm9ybWF0KGk9aSkgZm9yIGkgaW4gcmFuZ2UoMSwgbiArIDEpKQogICAgd3JpdGUoZiJzdHJlYW0tbWVyZ2VkLXtufS55YW1sIiwgYm9keSkK
+#!/usr/bin/env python3
+"""Generate Envoy configs for the STREAMING benchmark.
+
+Upstream = stream-up:8080 (emits one token / 30ms, 1000 tokens).
+All configs route prefix "/" so /stream works.
+
+Groups (Envoy 1.26.1, existing .so files):
+  stream-bare.yaml          : no golang filter
+  stream-pt-N.yaml          : N independent passthrough filters (filter.so, 1 so)
+  stream-ba-N.yaml          : N independent basic-auth filters (basic-auth.so)
+  stream-split-N.yaml       : N passthrough + N basic-auth across 2 .so
+  stream-merged-N.yaml      : N passthrough + N basic-auth in combo.so (1 so)
+"""
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+
+HEADER = """static_resources:
+  listeners:
+  - name: listener_0
+    address:
+      socket_address:
+        address: 0.0.0.0
+        port_value: 10000
+    filter_chains:
+    - filters:
+      - name: envoy.filters.network.http_connection_manager
+        typed_config:
+          "@type": type.googleapis.com/envoy.extensions.filters.network.http_connection_manager.v3.HttpConnectionManager
+          stat_prefix: ingress_http
+          http_filters:
+"""
+
+FOOTER = """          - name: envoy.filters.http.router
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.router.v3.Router
+          route_config:
+            name: local_route
+            virtual_hosts:
+            - name: local_service
+              domains: ["*"]
+              routes:
+              - match:
+                  prefix: "/"
+                route:
+                  cluster: upstream
+  clusters:
+  - name: upstream
+    connect_timeout: 1s
+    type: STRICT_DNS
+    load_assignment:
+      cluster_name: upstream
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: stream-up
+                port_value: 8080
+"""
+
+PT = """          - name: envoy.filters.http.golang
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.golang.v3alpha.Config
+              library_id: multi
+              library_path: /etc/envoy/filter.so
+              plugin_name: passthrough{i}
+"""
+BA = """          - name: envoy.filters.http.golang
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.golang.v3alpha.Config
+              library_id: basic
+              library_path: /etc/envoy/basic-auth/basic-auth.so
+              plugin_name: basic-auth{i}
+              plugin_config:
+                "@type": type.googleapis.com/xds.type.v3.TypedStruct
+                value:
+                  username: "fooname"
+                  password: "validpassword"
+"""
+PT_C = """          - name: envoy.filters.http.golang
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.golang.v3alpha.Config
+              library_id: combo
+              library_path: /etc/envoy/combo/combo.so
+              plugin_name: passthrough{i}
+              plugin_config:
+                "@type": type.googleapis.com/xds.type.v3.TypedStruct
+                value:
+                  username: "fooname"
+                  password: "validpassword"
+"""
+BA_C = """          - name: envoy.filters.http.golang
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.golang.v3alpha.Config
+              library_id: combo
+              library_path: /etc/envoy/combo/combo.so
+              plugin_name: basic-auth{i}
+              plugin_config:
+                "@type": type.googleapis.com/xds.type.v3.TypedStruct
+                value:
+                  username: "fooname"
+                  password: "validpassword"
+"""
+
+
+def write(name, body):
+    (BASE / name).write_text(HEADER + body + FOOTER, encoding="utf-8")
+    print("wrote", name)
+
+
+write("stream-bare.yaml", "")
+for n in [1, 5, 10]:
+    write(f"stream-pt-{n}.yaml", "".join(PT.format(i=i) for i in range(1, n + 1)))
+for n in [1, 5, 10]:
+    write(f"stream-ba-{n}.yaml", "".join(BA.format(i=i) for i in range(1, n + 1)))
+for n in [1, 5]:
+    # split: n pt (1 so) + n ba (1 so)
+    body = "".join(PT.format(i=i) for i in range(1, n + 1))
+    body += "".join(BA.format(i=i) for i in range(1, n + 1))
+    write(f"stream-split-{n}.yaml", body)
+    # merged: n pt + n ba in single combo.so
+    body = "".join(PT_C.format(i=i) for i in range(1, n + 1))
+    body += "".join(BA_C.format(i=i) for i in range(1, n + 1))
+    write(f"stream-merged-{n}.yaml", body)
