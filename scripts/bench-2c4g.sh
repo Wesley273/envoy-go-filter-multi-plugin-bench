@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Benchmark under 2 CPU / 4 GB constraint: passthrough and basic-auth, up to 10 plugins.
 # Usage:
-#   ./scripts/bench-2c4g.sh              # all: pt 0 1 2 3 5 10, ba 1 2 3 5 10
+#   ./scripts/bench-2c4g.sh              # all: pt 0 1 2 3 5 10, ba 0 1 2 3 5 10
 #   ./scripts/bench-2c4g.sh pt 0 3 10    # passthrough only
 #   ./scripts/bench-2c4g.sh ba 1 10      # basic-auth only
 set -euo pipefail
@@ -36,8 +36,9 @@ fi
 
 run_one() {
   mode="$1"; n="$2"
-  if [ "$mode" = "pt" ]; then
-    cfg="/etc/envoy/envoy-$n.yaml"
+  if [ "$mode" = "pt" ] || [ "$n" = "0" ]; then
+    # n=0 means bare Envoy, shared by both scenarios (no golang filter).
+    cfg="/etc/envoy/envoy-0.yaml"
   else
     cfg="/etc/envoy/basic-auth-$n.yaml"
   fi
@@ -80,14 +81,14 @@ run_one() {
 MODE="${1:-all}"
 if [ "$MODE" = "all" ]; then
   for n in 0 1 2 3 5 10; do run_one pt "$n"; done
-  for n in 1 2 3 5 10; do run_one ba "$n"; done
+  for n in 0 1 2 3 5 10; do run_one ba "$n"; done
 elif [ "$MODE" = "pt" ]; then
   shift
   [ "$#" -eq 0 ] && set -- 0 1 2 3 5 10
   for n in "$@"; do run_one pt "$n"; done
 elif [ "$MODE" = "ba" ]; then
   shift
-  [ "$#" -eq 0 ] && set -- 1 2 3 5 10
+  [ "$#" -eq 0 ] && set -- 0 1 2 3 5 10
   for n in "$@"; do run_one ba "$n"; done
 else
   echo "Unknown mode: $MODE (use all|pt|ba)" >&2
