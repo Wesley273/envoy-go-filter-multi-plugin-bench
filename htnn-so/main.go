@@ -1,1 +1,87 @@
-Ly8gQ3VzdG9tIEhUTk4gc2hhcmVkIGxpYnJhcnkgZm9yIGJlbmNobWFyay4KLy8KLy8gUmVnaXN0ZXJzOgovLyAgIC0gImZtIjogICBIVE5OIGZpbHRlciBtYW5hZ2VyICh0aGUgcmVzcG9uc2liaWxpdHktY2hhaW4gZGlzcGF0Y2hlcikKLy8gICAtICJub29wMSIuLiJub29wMTAiOiB0ZW4gcGFzcy10aHJvdWdoIHBsdWdpbnMgdGhhdCBkbyBub3RoaW5nLgovLwovLyBUaGlzIGxldHMgdXMgY29tcGFyZSwgdW5kZXIgdGhlIFNBTUUgRW52b3kgMS4zMiBhbmQgdGhlIFNBTUUgLnNvOgovLyAgIEEpIE4gaW5kZXBlbmRlbnQgZ29sYW5nIGZpbHRlcnMsIGVhY2ggcnVubmluZyBvbmUgbm9vcCBwbHVnaW4KLy8gICAgICAoY29uZmlndXJlZCBhcyBOIGBmbWAgZmlsdGVycyBlYWNoIHdpdGggMSBwbHVnaW4gaW4gaXRzIHBsdWdpbiBsaXN0KQovLyAgIEIpIE9ORSBgZm1gIGZpbHRlciBkaXNwYXRjaGluZyBOIG5vb3AgcGx1Z2lucyBpbnRlcm5hbGx5Ci8vIFRoZSBwbHVnaW4gbG9naWMgaXMgaWRlbnRpY2FsIChwYXNzLXRocm91Z2gpOyB0aGUgb25seSB2YXJpYWJsZSBpcyB0aGUKLy8gbnVtYmVyIG9mIEdvIGZpbHRlciBpbnN0YW5jZXMgLyBjZ28gYm91bmRhcnkgY3Jvc3NpbmdzLgoKcGFja2FnZSBtYWluCgppbXBvcnQgKAoJImZtdCIKCgkiZ2l0aHViLmNvbS9lbnZveXByb3h5L2Vudm95L2NvbnRyaWIvZ29sYW5nL2ZpbHRlcnMvaHR0cC9zb3VyY2UvZ28vcGtnL2h0dHAiCgkiZ29vZ2xlLmdvbGFuZy5vcmcvcHJvdG9idWYvdHlwZXMva25vd24vZW1wdHlwYiIKCgkibW9zbi5pby9odG5uL2FwaS9wa2cvZmlsdGVybWFuYWdlciIKCWZtYXBpICJtb3NuLmlvL2h0bm4vYXBpL3BrZy9maWx0ZXJtYW5hZ2VyL2FwaSIKCSJtb3NuLmlvL2h0bm4vYXBpL3BrZy9wbHVnaW5zIgopCgovLyBub29wRmlsdGVyIGRvZXMgbm90aGluZyBpbiBldmVyeSBwaGFzZSDigJQgcHVyZSBmcmFtZXdvcmsgb3ZlcmhlYWQuCnR5cGUgbm9vcEZpbHRlciBzdHJ1Y3QgewoJZm1hcGkuUGFzc1Rocm91Z2hGaWx0ZXIKfQoKdHlwZSBub29wRmFjdG9yeSBzdHJ1Y3R7fQoKZnVuYyAoZiAqbm9vcEZhY3RvcnkpIEZhY3RvcnkoKSBmbWFwaS5GaWx0ZXJGYWN0b3J5IHsKCXJldHVybiBmdW5jKGNvbmZpZyBpbnRlcmZhY2V7fSwgY2IgZm1hcGkuRmlsdGVyQ2FsbGJhY2tIYW5kbGVyKSBmbWFwaS5GaWx0ZXIgewoJCXJldHVybiAmbm9vcEZpbHRlcnt9Cgl9Cn0KCi8vIG5vb3BQbHVnaW4gaW1wbGVtZW50cyBwbHVnaW5zLlBsdWdpbi4gQ29uZmlnIHVzZXMgdGhlIGRlbW8gcHJvdG9idWYgY29uZmlnCi8vIHR5cGUgc28gaXQgc2F0aXNmaWVzIFBsdWdpbkNvbmZpZyAoUHJvdG9SZWZsZWN0ICsgVmFsaWRhdGUpIHdpdGggYW4gZW1wdHkgY29uZmlnLgp0eXBlIG5vb3BQbHVnaW4gc3RydWN0IHsKCXBsdWdpbnMuUGx1Z2luTWV0aG9kRGVmYXVsdEltcGwKfQoKZnVuYyAocCAqbm9vcFBsdWdpbikgRmFjdG9yeSgpIGZtYXBpLkZpbHRlckZhY3RvcnkgewoJcmV0dXJuICgmbm9vcEZhY3Rvcnl7fSkuRmFjdG9yeSgpCn0KCmZ1bmMgKHAgKm5vb3BQbHVnaW4pIENvbmZpZygpIGZtYXBpLlBsdWdpbkNvbmZpZyB7CglyZXR1cm4gJm5vb3BQbHVnaW5Db25maWd7fQp9CgovLyBub29wUGx1Z2luQ29uZmlnIHNhdGlzZmllcyBQbHVnaW5Db25maWc6IGVtcHR5cGIuRW1wdHkgcHJvdmlkZXMgUHJvdG9SZWZsZWN0LAovLyBhbmQgd2UgYWRkIGEgbm8tb3AgVmFsaWRhdGUuCnR5cGUgbm9vcFBsdWdpbkNvbmZpZyBzdHJ1Y3QgewoJZW1wdHlwYi5FbXB0eQp9CgpmdW5jIChjICpub29wUGx1Z2luQ29uZmlnKSBWYWxpZGF0ZSgpIGVycm9yIHsgcmV0dXJuIG5pbCB9CgpmdW5jIGluaXQoKSB7CgkvLyBSZWdpc3RlciB0ZW4gbm9vcCBwbHVnaW5zLgoJZm9yIGkgOj0gMTsgaSA8PSAxMDsgaSsrIHsKCQluYW1lIDo9IGZtdC5TcHJpbnRmKCJub29wJWQiLCBpKQoJCXBsdWdpbnMuUmVnaXN0ZXJQbHVnaW4obmFtZSwgJm5vb3BQbHVnaW57fSkKCX0KCgkvLyBSZWdpc3RlciB0aGUgSFROTiBmaWx0ZXIgbWFuYWdlciB1bmRlciBwbHVnaW4gbmFtZSAiZm0iLgoJaHR0cC5SZWdpc3Rlckh0dHBGaWx0ZXJGYWN0b3J5QW5kQ29uZmlnUGFyc2VyKAoJCSJmbSIsCgkJZmlsdGVybWFuYWdlci5GaWx0ZXJNYW5hZ2VyRmFjdG9yeSwKCQkmZmlsdGVybWFuYWdlci5GaWx0ZXJNYW5hZ2VyQ29uZmlnUGFyc2Vye30sCgkpCgoJLy8gUmVnaXN0ZXIgYSBuYXRpdmUgcGFzcy10aHJvdWdoIGdvbGFuZyBmaWx0ZXIgdW5kZXIgcGx1Z2luIG5hbWUgInB0Ii4KCS8vIFRoaXMgaXMgdGhlIFNBTUUga2luZCBvZiBmaWx0ZXIgdXNlZCBpbiB0aGUgZWFybGllciBtdWx0aS1maWx0ZXIgYmVuY2htYXJrLAoJLy8gc28gd2UgY2FuIGNvbXBhcmUgIk4gbmF0aXZlIGZpbHRlcnMiIHZzICIxIGZtIGRpc3BhdGNoaW5nIE4gcGx1Z2lucyIKCS8vIGluc2lkZSB0aGUgU0FNRSAuc28gYW5kIFNBTUUgRW52b3kgcHJvY2Vzcy4KCWh0dHAuUmVnaXN0ZXJIdHRwRmlsdGVyRmFjdG9yeUFuZENvbmZpZ1BhcnNlcigKCQkicHQiLAoJCWh0dHAuUGFzc1Rocm91Z2hGYWN0b3J5LAoJCWh0dHAuTnVsbFBhcnNlciwKCSkKfQoKZnVuYyBtYWluKCkge30K
+// Custom HTNN shared library for benchmark.
+//
+// Registers:
+//   - "fm":   HTNN filter manager (the responsibility-chain dispatcher)
+//   - "noop1".."noop10": ten pass-through plugins that do nothing.
+//
+// This lets us compare, under the SAME Envoy 1.32 and the SAME .so:
+//   A) N independent golang filters, each running one noop plugin
+//      (configured as N `fm` filters each with 1 plugin in its plugin list)
+//   B) ONE `fm` filter dispatching N noop plugins internally
+// The plugin logic is identical (pass-through); the only variable is the
+// number of Go filter instances / cgo boundary crossings.
+
+package main
+
+import (
+	"fmt"
+
+	"github.com/envoyproxy/envoy/contrib/golang/filters/http/source/go/pkg/http"
+	"google.golang.org/protobuf/types/known/emptypb"
+
+	"mosn.io/htnn/api/pkg/filtermanager"
+	fmapi "mosn.io/htnn/api/pkg/filtermanager/api"
+	"mosn.io/htnn/api/pkg/plugins"
+)
+
+// noopFilter does nothing in every phase — pure framework overhead.
+type noopFilter struct {
+	fmapi.PassThroughFilter
+}
+
+type noopFactory struct{}
+
+func (f *noopFactory) Factory() fmapi.FilterFactory {
+	return func(config interface{}, cb fmapi.FilterCallbackHandler) fmapi.Filter {
+		return &noopFilter{}
+	}
+}
+
+// noopPlugin implements plugins.Plugin. Config uses the demo protobuf config
+// type so it satisfies PluginConfig (ProtoReflect + Validate) with an empty config.
+type noopPlugin struct {
+	plugins.PluginMethodDefaultImpl
+}
+
+func (p *noopPlugin) Factory() fmapi.FilterFactory {
+	return (&noopFactory{}).Factory()
+}
+
+func (p *noopPlugin) Config() fmapi.PluginConfig {
+	return &noopPluginConfig{}
+}
+
+// noopPluginConfig satisfies PluginConfig: emptypb.Empty provides ProtoReflect,
+// and we add a no-op Validate.
+type noopPluginConfig struct {
+	emptypb.Empty
+}
+
+func (c *noopPluginConfig) Validate() error { return nil }
+
+func init() {
+	// Register ten noop plugins.
+	for i := 1; i <= 10; i++ {
+		name := fmt.Sprintf("noop%d", i)
+		plugins.RegisterPlugin(name, &noopPlugin{})
+	}
+
+	// Register the HTNN filter manager under plugin name "fm".
+	http.RegisterHttpFilterFactoryAndConfigParser(
+		"fm",
+		filtermanager.FilterManagerFactory,
+		&filtermanager.FilterManagerConfigParser{},
+	)
+
+	// Register a native pass-through golang filter under plugin name "pt".
+	// This is the SAME kind of filter used in the earlier multi-filter benchmark,
+	// so we can compare "N native filters" vs "1 fm dispatching N plugins"
+	// inside the SAME .so and SAME Envoy process.
+	http.RegisterHttpFilterFactoryAndConfigParser(
+		"pt",
+		http.PassThroughFactory,
+		http.NullParser,
+	)
+}
+
+func main() {}
