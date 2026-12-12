@@ -1,1 +1,10 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEJ1aWxkIHRoZSBzdHJlYW1pbmcgdXBzdHJlYW0gYW5kIGNsaWVudCBMaW51eCBiaW5hcmllcyAoc3RhdGljLCBDR08gb2ZmKS4KIyBOZWVkcyBhIEdvIHRvb2xjaGFpbiBvbiB0aGUgaG9zdCAoMS4yMSspLiBPdXRwdXQ6IHN0cmVhbS9zdHJlYW1fdXBzdHJlYW0sIHN0cmVhbS9zdHJlYW1fY2xpZW50CnNldCAtdQpIRVJFPSIkKGNkICIkKGRpcm5hbWUgIiQwIikiICYmIHB3ZCkiCkJFTkNIX0RJUj0iJChjZCAiJEhFUkUvLi4iICYmIHB3ZCkiCmNkICIkQkVOQ0hfRElSL3N0cmVhbSIKQ0dPX0VOQUJMRUQ9MCBHT09TPWxpbnV4IEdPQVJDSD1hbWQ2NCBnbyBidWlsZCAtbyBzdHJlYW1fdXBzdHJlYW0gc3RyZWFtX3Vwc3RyZWFtLmdvCkNHT19FTkFCTEVEPTAgR09PUz1saW51eCBHT0FSQ0g9YW1kNjQgZ28gYnVpbGQgLW8gc3RyZWFtX2NsaWVudCBzdHJlYW1fY2xpZW50LmdvCmVjaG8gImJ1aWx0IHN0cmVhbV91cHN0cmVhbSBhbmQgc3RyZWFtX2NsaWVudCIK
+#!/usr/bin/env bash
+# Build the streaming upstream and client Linux binaries (static, CGO off).
+# Needs a Go toolchain on the host (1.21+). Output: stream/stream_upstream, stream/stream_client
+set -u
+HERE="$(cd "$(dirname "$0")" && pwd)"
+BENCH_DIR="$(cd "$HERE/.." && pwd)"
+cd "$BENCH_DIR/stream"
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o stream_upstream stream_upstream.go
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o stream_client stream_client.go
+echo "built stream_upstream and stream_client"
