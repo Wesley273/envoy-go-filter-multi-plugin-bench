@@ -20,3 +20,6 @@ results-stream/*.txt
 results-stream/*.summary
 __pycache__/
 *.pyc
+
+results-htnn*/*.status
+results-stream-nb/*.status

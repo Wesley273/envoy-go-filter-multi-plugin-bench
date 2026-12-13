@@ -1,5 +1,7 @@
 # HTNN filter manager 收益 & 流式场景开销实测报告
 
+> **⚠️ 实验 1 的结论已被后续实测修正**：本文原先把 `fm-N` 慢于 `pt-N` 归因于「noop 插件未声明 `NonBlockingPhases()`，每插件每阶段起 goroutine」。后续验证发现，仅嵌入 `PassThroughFilter`、未覆写任何方法的插件，其阶段会被 HTNN 反射机制**整体跳过**，根本没有 goroutine；且异步路径是「每阶段一个 goroutine」，不是「每插件一个」。正确配置（显式覆写阶段 + 声明 `NonBlockingPhases`）下，N=10 时 fm 反而比 pt 快约 78%。详见 [REPORT-htnn-nonblocking-factors.md](REPORT-htnn-nonblocking-factors.md)。本文实验 2/3 的流式数据仍然有效。
+
 本报告包含三组新增实验：
 
 1. **HTNN filter manager 收益**：N 个独立 Go filter vs 1 个 filter manager 内部派发 N 个插件

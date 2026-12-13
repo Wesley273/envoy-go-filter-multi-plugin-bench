@@ -5,7 +5,7 @@
 - `passthrough`：插件体为空（`http.PassThroughFactory`），测的是框架本身的固定成本——cgo 边界穿越、goroutine 调度、跨线程 callback、header/body 处理等。
 - `basic-auth`：读取 `authorization` header、base64 解码、切分用户名密码并比对，每个插件独立执行一次，用来看加上真实逻辑后的变化。
 
-完整分析与原始数据见 [2c4g / 10 插件报告](REPORT-2c4g-10plugins.md)、[多个 .so 场景报告](REPORT-multi-so.md)、[HTNN + 流式场景报告](REPORT-htnn-and-streaming.md) 和 [早期基线报告](REPORT.md)。
+完整分析与原始数据见 [2c4g / 10 插件报告](REPORT-2c4g-10plugins.md)、[多个 .so 场景报告](REPORT-multi-so.md)、[HTNN + 流式场景报告](REPORT-htnn-and-streaming.md)、[HTNN NonBlockingPhases 因子拆分报告](REPORT-htnn-nonblocking-factors.md) 和 [早期基线报告](REPORT.md)。
 
 ## 核心结论
 
@@ -141,14 +141,45 @@ python3 scripts/summarize-multi-so.py
 | 5 | 27955 QPS | 23734 QPS | -15% |
 | 10 | 20916 QPS | ~18000 QPS* | ~-14% |
 
-- **空插件基准下 HTNN filter manager 反而慢约 15%**：noop 插件没声明 `NonBlockingPhases()`，每阶段都起 goroutine + 跨线程回调；fm 自身还有 sync.Pool / 反射 / header 缓存成本。收益要靠声明 NonBlockingPhases 或真实业务逻辑体现。
-- **稳定性坑**：fm 场景在 Envoy 1.32 下反复出现 `SIGSEGV in envoyGoFilterHttpFinalize`，10 插件时约 2/3 概率崩溃（Golang filter cgo 生命周期 + GC finalize 的已知 WIP 问题）。原生 pt 场景未复现。
-- 结论修正：「合并到单 filter」在架构与稳定性上仍可取，但**不等于更快**，是否更快取决于插件配置与逻辑。
+- **该结论已被修正，勿直接引用**：上表是早期「noop 只嵌入 `PassThroughFilter`、未覆写任何方法」的配置，HTNN 会把它的所有阶段整体跳过，根本没有 goroutine；该配置下 fm 还偶发 `SIGSEGV in envoyGoFilterHttpFinalize`。正确配置下的结果见下面「实验六」。
+- 稳定性：Envoy 1.32 + Golang filter 的 cgo finalize 属 WIP 风险，部分配置下仍可能崩溃，生产需评估。
 
 ```bash
 ./scripts/build-htnn-so.sh            # 需先 clone HTNN 到工作区 ../htnn
 python3 gen_htnn_configs.py
 # 用 envoy:contrib-v1.32.0 + htnn-bench.so 跑 htnn-{pt,fm}-{1,5,10}.yaml
+```
+
+## 实验六：HTNN `NonBlockingPhases` 与真实插件操作的因子拆分（Envoy 1.32）
+
+见 [REPORT-htnn-nonblocking-factors.md](REPORT-htnn-nonblocking-factors.md)。**修正实验四的归因**：
+
+1. HTNN 用反射判断阶段是否要跑：仅嵌入 `PassThroughFilter`、未显式覆写方法的插件，其阶段会被整体跳过（`canSkip*`），不产生 goroutine。异步路径是**每阶段一个 goroutine**，N 个插件在同一 goroutine 内顺序执行——不是「每插件每阶段一个」。
+2. 用「显式覆写全部阶段 + 空逻辑」与「显式覆写 + path/header 匹配」两组插件，各测异步（不声明）/同步（声明 `NonBlockingPhases()`）两条路径。
+
+短连接 QPS（c=50，同一 `.so` / Envoy 1.32）：
+
+| N | pt-N | fmasync-N（异步空） | fmnb-N（同步空） | fmmatchasync-N（异步+匹配） | fmmatch-N（同步+匹配） |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 40054 | 26225 | **38952** | 24890 | 37031 |
+| 5 | 28782 | 26154 | **38447** | 24554 | 35655 |
+| 10 | 21495 | 25929 | **38219** | 24197 | 35306 |
+
+流式 CPU（并发 1000，1000 token×30ms，40s，CPU avg）：
+
+| 场景 | bare | pt-5 | pt-10 | fmasync-1/5/10 | fmnb-1/5/10 | fmmatch-5 |
+|---|---:|---:|---:|---:|---:|---:|
+| CPU | 34.0% | 47.5% | 57.0% | 56.9% / 57.2% / 57.4% | 41.1% / 40.8% / 41.7% | 40.6% |
+
+- **声明 `NonBlockingPhases()` 的收益是决定性的**：短连接 QPS 约 +49%，流式 CPU 约 −16pp（插件代码完全相同，唯一变量是 phase 声明）。
+- **开销不随插件数增长**；责任链收敛的收益恰在同步路径显现：N=10 时 `fmnb` 比 `pt` 快约 **78%**（38219 vs 21495），流式省约 15pp CPU。此前「fm 比 pt 慢 15%」是阶段跳过 + 偶发崩溃的特殊配置，不能推广。
+- 轻量 path/header 匹配成本很小（同步下比空插件低 4%~8%）；token 间隔恒为 ~32.8ms，filter 只影响 CPU 与首 token。
+
+```bash
+./scripts/build-htnn-so.sh
+python3 gen_htnn_nb_configs.py
+./scripts/bench-htnn-nb-qps.sh fmnb10 htnn-nb-fmnb-10.yaml 15s 50
+./scripts/bench-htnn-nb-stream.sh fmnb10 stream-htnn-fmnb-10.yaml 1000 40
 ```
 
 ## 实验五：流式场景（30ms/token × 1000 token）
@@ -191,11 +222,12 @@ python3 gen_stream_configs.py
 ├── REPORT-2c4g-10plugins.md   # 2c4g / 10 插件 / basic-auth 报告
 ├── REPORT-multi-so.md          # 多个 .so 场景报告
 ├── REPORT-htnn-and-streaming.md  # HTNN filter manager + 流式场景报告
+├── REPORT-htnn-nonblocking-factors.md  # HTNN NonBlockingPhases 因子拆分报告
 ├── REPORT.md                  # 早期基线报告
 ├── config.go / go.mod / go.sum           # passthrough 插件源码（注册 passthrough1~10）
 ├── basic-auth/                           # basic-auth 插件源码（注册 basic-auth1~10）
 ├── combo/                                # 合并两组插件的对照组 .so
-├── htnn-so/main.go                       # 自定义 HTNN so 源码（fm + noop1~10 + 原生 pt）
+├── htnn-so/main.go                       # 自定义 HTNN so 源码（fm + pt + noop/bnoop/nbnoop/bmatch/match 各 1~10）
 ├── htnn-bench.so                         # 编译产物（.gitignore 排除）
 ├── stream/                               # 流式上游/客户端源码与二进制
 │   ├── stream_upstream.go / stream_client.go
@@ -205,15 +237,16 @@ python3 gen_stream_configs.py
 ├── multi-so-{merged,split,split-min,merged-large,split-large}.yaml  # 多 .so 配置
 ├── htnn-{bare,pt-*,fm-*}.yaml            # HTNN 实验配置（Envoy 1.32）
 ├── stream-*.yaml                         # 流式场景配置
-├── gen_htnn_configs.py / gen_stream_configs.py  # 配置生成脚本
+├── gen_htnn_configs.py / gen_stream_configs.py / gen_htnn_nb_configs.py  # 配置生成脚本
 ├── results-2c4g/, results-2c4g-repeat/   # 主实验原始 JSON
 ├── results-multi-so/, results-multi-so-repeat/  # 多 .so 实验原始 JSON
-├── results-htnn*/                        # HTNN 实验原始 JSON
-├── results-stream/                       # 流式实验 JSON + CPU 采样
+├── results-htnn*/, results-htnn-nb/      # HTNN 实验原始 JSON
+├── results-stream/, results-stream-nb/   # 流式实验 JSON + CPU 采样
 ├── results/, results-repeat/             # 早期基线原始 JSON
 └── scripts/
     ├── build-plugin.sh / build-basic-auth.sh / build-combo.sh  # 构建三个 .so
     ├── build-htnn-so.sh                       # 构建 HTNN so
+    ├── bench-htnn-nb-qps.sh / bench-htnn-nb-stream.sh  # NonBlockingPhases 实验
     ├── build-stream-tools.sh / start-stream-up.sh / bench-stream.sh  # 流式实验
     ├── bench-2c4g.sh / summarize-2c4g.py      # 主实验压测与汇总
     ├── bench-multi-so.sh / summarize-multi-so.py  # 多 .so 实验
@@ -234,6 +267,8 @@ python3 gen_stream_configs.py
 ## 适用场景建议
 
 - 这些数字是**空插件框架开销**和轻逻辑开销；真实业务的 CPU 消耗要另算，逻辑较重时基础开销占比会被摊薄。
-- 插件数量多时，优先合并到**一个 Go filter + 内部插件框架**（如 HTNN 的 filter manager 或自研 manager），而不是在 filter chain 里堆叠多个 `envoy.filters.http.golang`。
+- 插件数量多时，优先合并到**一个 Go filter + 内部插件框架**（如 HTNN 的 filter manager 或自研 manager），而不是在 filter chain 里堆叠多个 `envoy.filters.http.golang`。同步路径下 10 插件比 10 个独立 filter 快约 78%。
+- **插件必须显式覆写阶段方法**，否则 HTNN 会整段跳过（这既是性能优化，也意味着插件逻辑不会执行）。
+- 对纯 CPU 的轻量阶段（读 header、path 匹配等）声明 `NonBlockingPhases` / `NonBlockingPhases()`：短连接 QPS +49%、流式 CPU −16pp；含 I/O / sleep / channel 等待的阶段保持异步。
 - 只对特定路由生效的插件，用 per-route / per-virtualhost 配置，避免全局挂载。
-- 简单只改 header 的场景，考虑 `NonBlockingPhases` 减少不必要的 goroutine 包装；避免在插件里逐条写 access log 或按请求 `DefineMetric`。
+- 避免在插件里逐条写 access log 或按请求 `DefineMetric`；同时关注 Envoy Golang filter 的 cgo finalize WIP 稳定性风险。

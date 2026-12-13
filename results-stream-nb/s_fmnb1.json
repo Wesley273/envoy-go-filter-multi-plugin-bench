@@ -1,0 +1,18 @@
+{
+  "url": "http://envoy-stream:10000/stream",
+  "concurrency": 1000,
+  "duration_sec": 40,
+  "completed": 3000,
+  "errors": 0,
+  "total_tokens": 1466436,
+  "streams_per_sec": 75,
+  "tokens_per_sec": 36660.9,
+  "ttfb_avg_ms": 133.24063233333345,
+  "ttfb_p50_ms": 26.751,
+  "ttfb_p90_ms": 371.605,
+  "ttfb_p99_ms": 374.014,
+  "total_avg_ms": 16102.566170333292,
+  "total_p50_ms": 16010.499,
+  "total_p99_ms": 16352.796,
+  "inter_token_avg_ms": 32.7366603616592
+}
