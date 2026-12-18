@@ -5,7 +5,7 @@
 - `passthrough`：插件体为空（`http.PassThroughFactory`），测的是框架本身的固定成本——cgo 边界穿越、goroutine 调度、跨线程 callback、header/body 处理等。
 - `basic-auth`：读取 `authorization` header、base64 解码、切分用户名密码并比对，每个插件独立执行一次，用来看加上真实逻辑后的变化。
 
-完整分析与原始数据见 [2c4g / 10 插件报告](REPORT-2c4g-10plugins.md)、[多个 .so 场景报告](REPORT-multi-so.md)、[HTNN + 流式场景报告](REPORT-htnn-and-streaming.md)、[HTNN NonBlockingPhases 因子拆分报告](REPORT-htnn-nonblocking-factors.md) 和 [早期基线报告](REPORT.md)。
+完整分析与原始数据见 [2c4g / 10 插件报告](REPORT-2c4g-10plugins.md)、[多个 .so 场景报告](REPORT-multi-so.md)、[HTNN + 流式场景报告](REPORT-htnn-and-streaming.md)、[HTNN NonBlockingPhases 因子拆分报告](REPORT-htnn-nonblocking-factors.md)、[高并发 TTFB 离散度诊断](REPORT-ttfb-spread.md) 和 [早期基线报告](REPORT.md)。
 
 ## 核心结论
 
@@ -223,6 +223,7 @@ python3 gen_stream_configs.py
 ├── REPORT-multi-so.md          # 多个 .so 场景报告
 ├── REPORT-htnn-and-streaming.md  # HTNN filter manager + 流式场景报告
 ├── REPORT-htnn-nonblocking-factors.md  # HTNN NonBlockingPhases 因子拆分报告
+├── REPORT-ttfb-spread.md               # 高并发 TTFB 离散度诊断（锁 vs Envoy 瓶颈）
 ├── REPORT.md                  # 早期基线报告
 ├── config.go / go.mod / go.sum           # passthrough 插件源码（注册 passthrough1~10）
 ├── basic-auth/                           # basic-auth 插件源码（注册 basic-auth1~10）
@@ -231,7 +232,8 @@ python3 gen_stream_configs.py
 ├── htnn-bench.so                         # 编译产物（.gitignore 排除）
 ├── stream/                               # 流式上游/客户端源码与二进制
 │   ├── stream_upstream.go / stream_client.go
-│   └── stream_upstream / stream_client      # Linux 二进制（.gitignore 排除）
+│   └── ttfb_trace_client.go                 # TTFB 分阶段诊断客户端（httptrace）
+│   └── stream_upstream / stream_client / ttfb_trace_client  # Linux 二进制（.gitignore 排除）
 ├── envoy-{0,1,2,3,5,10}.yaml             # passthrough 各插件数的 Envoy 配置
 ├── basic-auth-{1,2,3,5,10}.yaml          # basic-auth 各插件数的 Envoy 配置
 ├── multi-so-{merged,split,split-min,merged-large,split-large}.yaml  # 多 .so 配置
@@ -272,3 +274,7 @@ python3 gen_stream_configs.py
 - 对纯 CPU 的轻量阶段（读 header、path 匹配等）声明 `NonBlockingPhases` / `NonBlockingPhases()`：短连接 QPS +49%、流式 CPU −16pp；含 I/O / sleep / channel 等待的阶段保持异步。
 - 只对特定路由生效的插件，用 per-route / per-virtualhost 配置，避免全局挂载。
 - 避免在插件里逐条写 access log 或按请求 `DefineMetric`；同时关注 Envoy Golang filter 的 cgo finalize WIP 稳定性风险。
+
+## 高并发首 token 离散度
+
+c=1000 时 TTFB p50 ~45ms 但 p90 ~450ms，主因**不是插件锁**：裸 Envoy 和直连上游都复现。根因是压测客户端 1000 并发同时冷启动造成的 DNS/TCP 建连风暴（DNS 单项 p50 158ms），错开 3 秒启动后 TTFB p50 从 223ms 降到 0.5ms。Envoy worker 数不足是次要但真实的因素：`--concurrency` 从 2 升到 8，服务端侧首字节 p50 从 26ms 降到 13ms。`--concurrency` 建议 >= 物理核数；报告 TTFB 时同时给出建连侧和服务端侧指标。详见 [REPORT-ttfb-spread.md](REPORT-ttfb-spread.md)。

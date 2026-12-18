@@ -1,0 +1,18 @@
+{
+  "url": "http://stream-up:8080/stream",
+  "concurrency": 1000,
+  "duration_sec": 40,
+  "completed": 2000,
+  "errors": 0,
+  "total_tokens": 2000000,
+  "streams_per_sec": 50,
+  "tokens_per_sec": 50000,
+  "ttfb_avg_ms": 118.22240499999995,
+  "ttfb_p50_ms": 9.742,
+  "ttfb_p90_ms": 258.013,
+  "ttfb_p99_ms": 277.965,
+  "total_avg_ms": 30780.743439999926,
+  "total_p50_ms": 30649.154,
+  "total_p99_ms": 30966.905,
+  "inter_token_avg_ms": 30.69321424924922
+}
